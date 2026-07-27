@@ -1,29 +1,62 @@
 @import "/assets/styles/styles.module.scss";
 
+.rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  min-height: 0;
+}
+
 .icon {
   fill: var(--color-accent-yellow, $yellow);
-  width: spacing(4);
-  height: spacing(4);
+  width: spacing(3);
+  height: spacing(3);
   transition: fill 0.3s ease;
 }
 
 .circle {
-  width: spacing(4);
-  height: spacing(4);
-  border-color: var(--color-text-secondary, $whiteDark);
+  box-sizing: border-box;
+  width: spacing(5);
+  height: spacing(5);
   display: flex;
-  padding: 4px;
-  align-self: baseline;
-  border-style: solid;
-  border-width: 2px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--color-text-secondary, $whiteDark);
   border-radius: 50%;
-  transition: border-color 0.3s ease;
+  background-color: var(--color-bg-strong, $darkStrong);
+  transition: border-color 0.3s ease, background-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
-.line{
+.circleActive {
+  border-color: var(--color-accent-green, $green);
+  background-color: color-mix(
+    in srgb,
+    var(--color-accent-green, $green) 14%,
+    var(--color-bg-strong, $darkStrong)
+  );
+  box-shadow: 0 2px 8px
+    color-mix(in srgb, var(--color-accent-green, $green) 35%, transparent);
+
+  .icon {
+    fill: var(--color-accent-green, $green);
+  }
+}
+
+.railActive .line {
+  background-color: var(--color-accent-green, $green);
+  opacity: 0.7;
+}
+
+.line {
   width: 2px;
-  flex-grow: 1;
-  background-color: var(--color-text-secondary, $whiteDark);
+  flex: 1 1 auto;
+  min-height: spacing(3);
+  margin-top: spacing(0.75);
+  background-color: var(--popup-border, #3e3e42);
+  border-radius: 1px;
+  transform-origin: top center;
   transition: background-color 0.3s ease;
 }
-

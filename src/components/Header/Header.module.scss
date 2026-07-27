@@ -1,53 +1,429 @@
-@import "/assets/styles/styles.module.scss";
+﻿@import "/assets/styles/styles.module.scss";
 
 .root {
+  box-sizing: border-box;
   display: flex;
-  overflow: hidden;
+  overflow-x: hidden;
+  max-width: 100%;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   font-family: "Fira Code", monospace;
-  padding-top: spacing(12);
-  padding-bottom: spacing(10);
-  padding-left: spacing(3);
-  padding-right: spacing(3);
+  padding-top: 0;
+  padding-bottom: spacing(8);
+  padding-left: 0;
+  padding-right: 0;
   background-color: var(--color-bg-main, $darkMain);
   color: var(--color-text-secondary, $colorMain);
   text-align: center;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.header {
-  font-size: spacing(6);
+.chrome {
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 spacing(5);
+  padding: 0;
+  border-bottom: 1px solid var(--color-accent-green, $green);
+  background-color: var(--color-bg-strong, $darkStrong);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.titleBar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: spacing(2);
+  width: 100%;
+  max-width: 100%;
+  min-height: spacing(7);
+  padding: spacing(1.25) spacing(3);
+  background-color: var(--color-bg-strong, $darkStrong);
+  border-bottom: 1px solid var(--popup-border, #3e3e42);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.titleBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing(1.5);
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  font-size: spacing(1.75);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.themeDock {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.traffic {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing(0.75);
+  flex-shrink: 0;
+}
+
+.trafficRed,
+.trafficYellow,
+.trafficGreen {
+  width: spacing(1.25);
+  height: spacing(1.25);
+  border-radius: 50%;
+}
+
+.trafficRed {
+  background-color: var(--color-accent-red, $red);
+}
+
+.trafficYellow {
+  background-color: var(--color-accent-yellow, $yellow);
+}
+
+.trafficGreen {
+  background-color: var(--color-accent-green, $green);
+}
+
+.appName {
+  color: var(--color-text-primary, $white);
   font-weight: 500;
-  margin-bottom: 0;
-  margin-top: 0;
-  color: var(--color-component, $colorComponent);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.appSep {
+  color: var(--color-text-secondary, $colorMain);
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.appFile {
+  color: var(--color-accent-blue-light, $colorSecondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.tabRow {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: spacing(2);
+  width: 100%;
+  max-width: 100%;
+  min-height: spacing(6);
+  border-bottom: 1px solid var(--popup-border, #3e3e42);
+  background-color: var(--color-bg-strong, $darkStrong);
+  padding: spacing(1) spacing(3) 0;
+  overflow: hidden;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.tabActive {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: spacing(1);
+  min-width: 0;
+  max-width: calc(100% - #{spacing(12)});
+  padding: spacing(1.5) spacing(2.5);
+  margin-bottom: -1px;
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-bottom-color: var(--color-bg-main, $darkMain);
+  border-radius: spacing(1) spacing(1) 0 0;
+  background-color: var(--color-bg-main, $darkMain);
+  color: var(--color-text-primary, $white);
+  font-size: spacing(2);
+  font-weight: 500;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.tabDot {
+  width: spacing(1);
+  height: spacing(1);
+  border-radius: 50%;
+  background-color: var(--color-accent-green, $green);
+  flex-shrink: 0;
+}
+
+.tabMeta {
+  box-sizing: border-box;
+  align-self: center;
+  flex-shrink: 0;
+  padding-bottom: spacing(1.5);
+  padding-right: spacing(0.5);
+  font-size: spacing(1.75);
+  color: var(--color-text-secondary, $colorMain);
+  white-space: nowrap;
   transition: color 0.3s ease;
-  @media (max-width: 570px) {
-    padding-top: 0;
-  }
 }
 
-.subheader {
-  font-weight: 400;
+.breadcrumb {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: spacing(0.5);
+  width: 100%;
+  max-width: 100%;
+  padding: spacing(1.25) spacing(3);
+  background-color: var(--color-bg-light, $darkLight);
+  font-size: spacing(1.75);
+  line-height: 1.3;
+  text-align: left;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
 }
 
-.photo {
-  width: 200px;
-  height: 200px;
-  border-radius: "50%";
-  object-fit: "cover";
-  margin-bottom: 10px;
+.crumbMuted {
+  color: var(--color-text-secondary, $colorMain);
+  transition: color 0.3s ease;
 }
 
-.propsText {
-  font-family: "Fira Code", monospace;
+.crumbSep {
+  color: var(--color-text-secondary, $colorMain);
+  opacity: 0.7;
+}
+
+.crumbActive {
   color: var(--color-accent-blue-light, $colorSecondary);
   transition: color 0.3s ease;
 }
 
-.keysContainer {
-  position: relative;
-  display: flex;
+.stage {
+  box-sizing: border-box;
+  width: min(100%, 1100px);
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 spacing(3);
+  overflow-x: hidden;
+}
+
+.header {
+  margin: 0 0 spacing(2.5);
+  font-size: clamp(#{spacing(3)}, 3.6vw, #{spacing(6)});
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-component, $colorComponent);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  transition: color 0.3s ease;
+}
+
+.lockup {
+  display: inline;
+}
+
+.tag {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.name {
+  color: var(--color-component, $colorComponent);
+  transition: color 0.3s ease;
+}
+
+.tail {
+  display: inline;
+  color: var(--color-component, $colorComponent);
+}
+
+.closing {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  column-gap: 0.12em;
+  vertical-align: baseline;
+}
+
+.subheader {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: min(100%, 920px);
+  padding: 0 spacing(1);
+  font-size: clamp(#{spacing(1.75)}, 1.7vw, #{spacing(2.25)});
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: left;
+  overflow-x: hidden;
+}
+
+.codeLine {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: spacing(2) spacing(2.5);
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  background-color: var(--color-bg-strong, $darkStrong);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.kw {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.ident {
+  color: var(--color-accent-blue-light, $colorSecondary);
+  transition: color 0.3s ease;
+}
+
+.op {
+  color: var(--color-text-primary, $white);
+  transition: color 0.3s ease;
+}
+
+.string {
+  color: var(--color-accent-yellow, $yellow);
+  transition: color 0.3s ease;
+}
+
+.socialNav {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin-top: spacing(1);
+  overflow-x: hidden;
+}
+
+@media (min-width: 900px) {
+  .codeLine {
+    width: fit-content;
+    white-space: nowrap;
+    overflow-x: auto;
+  }
+}
+
+@media (min-width: 760px) {
+  .lockup {
+    white-space: nowrap;
+  }
+
+  .tail {
+    display: inline-flex;
+    align-items: baseline;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    column-gap: 0.12em;
+  }
+}
+
+@media (max-width: 759px) {
+  .root {
+    padding-bottom: spacing(5);
+  }
+
+  .chrome {
+    margin-bottom: spacing(3.5);
+  }
+
+  .titleBar {
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: spacing(1);
+    padding: spacing(1) spacing(2);
+  }
+
+  .titleBrand {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .themeDock {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .appSep,
+  .appFile {
+    display: none;
+  }
+
+  .tabRow,
+  .breadcrumb {
+    padding-left: spacing(2);
+    padding-right: spacing(2);
+  }
+
+  .tabActive {
+    max-width: 100%;
+    padding: spacing(1.25) spacing(2);
+    font-size: spacing(1.75);
+  }
+
+  .tabMeta {
+    display: none;
+  }
+
+  .stage {
+    padding: 0 spacing(2);
+  }
+
+  .header {
+    font-size: clamp(#{spacing(2.5)}, 6.2vw, #{spacing(4)});
+    margin-bottom: spacing(2);
+  }
+
+  .subheader {
+    padding: 0;
+    font-size: clamp(#{spacing(1.65)}, 3.6vw, #{spacing(2)});
+  }
+
+  .codeLine {
+    padding: spacing(1.5) spacing(2);
+  }
+}
+
+@media (max-width: 420px) {
+  .titleBar {
+    padding: spacing(1) spacing(1.5);
+  }
+
+  .tabRow,
+  .breadcrumb,
+  .stage {
+    padding-left: spacing(1.5);
+    padding-right: spacing(1.5);
+  }
+
+  .header {
+    font-size: clamp(#{spacing(2.25)}, 7vw, #{spacing(3.5)});
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chrome,
+  .header,
+  .subheader,
+  .socialNav {
+    opacity: 1;
+    transform: none;
+  }
 }

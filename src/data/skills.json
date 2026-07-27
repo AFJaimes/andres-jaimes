@@ -1,30 +1,29 @@
 [
   {
-    "title": "Languages",
+    "title": "Frontend & UI Architecture",
     "content": [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
       "HTML",
       "CSS",
-      "React",
-      "JavaScript",
-      "TypeScript",
-      "Nextjs",
-      "SASS",
-      "SQL",
-      "Visual Basic",
-      "C#"
+      "Tailwind CSS",
+      "Material-UI",
+      "Sass",
+      "GSAP",
+      "Three.js"
     ]
   },
   {
-    "title": "Frameworks",
+    "title": "Backend, Data & Cloud",
     "content": [
-      "Material-UI",
-      "Tailwind CSS",
-      "GSAP",
-      "Three.js",
-      "jQuery",
-      "Bootstrap",
-      "Material Design",
-      "ASP.NET"
+      "Supabase",
+      "PostgreSQL",
+      "Node.js",
+      "SQL Server",
+      "ASP.NET",
+      "C#"
     ]
   },
   {
@@ -37,27 +36,23 @@
     ]
   },
   {
-    "title": "AI & Development Tools",
+    "title": "AI & Productivity",
     "content": [
-      "Cursor AI",
-      "Prompt Engineering",
-      "Git",
-      "GitHub",
-      "CI/CD"
+      "Cursor",
+      "OpenCode",
+      "Ollama",
+      "Prompt Engineering"
     ]
   },
   {
-    "title": "Tools",
+    "title": "Tools, SEO & Performance",
     "content": [
-      "Adobe Photoshop",
-      "Procreate",
-      "SQL Server",
+      "Google Search Console",
       "Google Analytics",
-      "Google DataStudio",
-      "Adobe After Effects",
-      "Adobe Illustrator",
-      "ScreamingFrog",
-      "Microsoft Azure"
+      "Web Performance Optimization",
+      "CI/CD",
+      "Git",
+      "GitHub"
     ]
   },
   {
@@ -65,10 +60,9 @@
     "content": [
       "Motion Design",
       "SEO Analysis",
-      "Testing",
-      "Requirements Gathering",
-      "Responsive Web Design",
       "UI/UX Design",
+      "Responsive Web Design",
+      "Testing",
       "Scrum Master"
     ]
   }

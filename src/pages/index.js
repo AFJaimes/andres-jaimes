@@ -7,6 +7,7 @@ import Divider from "@material-ui/core/Divider";
 import About from "components/About/About";
 import Experience from "components/Experience/Experience";
 import Projects from "components/Projects/Projects";
+import Footer from "components/Footer/Footer";
 
 const siteUrl = "https://www.afjaimes.com";
 const siteName = "Andrés Felipe Jaimes Sánchez";
@@ -52,14 +53,14 @@ export default function Home() {
         <Header />
         <Divider />
         <main id="main-content">
-          <Grid container>
-            <Grid item sm={12} md={9}>
+          <Grid container alignItems="flex-start">
+            <Grid item sm={12} md={6}>
               <About />
               <Divider />
-              <Experience />
-            </Grid>
-            <Grid item sm={12} md={3}>
               <Skills />
+            </Grid>
+            <Grid item sm={12} md={6}>
+              <Experience />
             </Grid>
             <Grid item xs={12}>
               <Divider />
@@ -67,6 +68,7 @@ export default function Home() {
             </Grid>
           </Grid>
         </main>
+        <Footer />
       </div>
     </>
   );

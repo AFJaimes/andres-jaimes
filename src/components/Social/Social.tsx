@@ -2,13 +2,16 @@ import { FunctionComponent } from "react";
 import { useLanguage } from "contexts/LanguageContext";
 import LinkedInIcon from "@material-ui/icons/LinkedIn";
 import GitHubIcon from "@material-ui/icons/GitHub";
+import WhatsAppIcon from "@material-ui/icons/WhatsApp";
 import css from "./Social.module.scss";
+
+const WHATSAPP_URL = "https://wa.me/573015520340";
 
 const Social: FunctionComponent = () => {
   const { t } = useLanguage();
 
   return (
-    <section className={css.root}>
+    <div className={css.root}>
       <a
         target="_blank"
         rel="noopener noreferrer nofollow noindex"
@@ -18,7 +21,6 @@ const Social: FunctionComponent = () => {
       >
         <LinkedInIcon aria-hidden="true" />
       </a>
-      {' '}
       <a
         target="_blank"
         rel="noopener noreferrer nofollow noindex"
@@ -28,7 +30,16 @@ const Social: FunctionComponent = () => {
       >
         <GitHubIcon aria-hidden="true" />
       </a>
-    </section>
+      <a
+        target="_blank"
+        rel="noopener noreferrer nofollow noindex"
+        href={WHATSAPP_URL}
+        className={css.colorGreen}
+        aria-label={t("social.whatsapp")}
+      >
+        <WhatsAppIcon aria-hidden="true" />
+      </a>
+    </div>
   );
 };
 

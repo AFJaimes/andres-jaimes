@@ -1,40 +1,42 @@
 {
   "header": {
     "softwareEngineer": "Software Engineer",
+    "uiUxSenior": "UI/UX Senior Developer",
     "catLover": "Cat Lover"
   },
   "about": {
-    "description": "As a Computer Systems Engineer with a passion for crafting exceptional digital experiences, I specialize in creating intuitive user interfaces and engaging user experiences. My expertise lies at the intersection of design and development, where I bring ideas to life through clean, efficient code.\n\nI'm driven by the challenge of transforming concepts into visually stunning and functional applications. Whether it's building interactive animations, responsive layouts, or seamless user flows, my focus is always on creating memorable experiences that delight users while maintaining technical excellence.\n\nMy approach combines modern web technologies with creative problem-solving, constantly exploring new tools and techniques to push the boundaries of what's possible in front-end development. I believe great code should not only work flawlessly but also look beautiful and feel intuitive."
+    "description": "Senior Frontend Developer and Systems Engineer with over 12 years of experience in UI/UX architecture, performance optimization, and scalable web development. I specialize in React, TypeScript, and Next.js, and integrate AI-driven workflows (Cursor, OpenCode) to accelerate delivery without sacrificing craft.\n\nI'm driven by transforming concepts into high-performance, visually sharp applications for global brands — from design systems and motion-rich experiences to measurable SEO and operational gains.\n\nMy approach combines modern web technologies with creative problem-solving. I believe great code should not only work flawlessly but also look beautiful and feel intuitive."
   },
   "experience": {
     "today": "TODAY",
     "workExperience": "Work Experience",
     "jobs": {
       "bairesdev": {
-        "jobTitle": "Senior Frontend Developer",
-        "description": "Develop and assist projects for Akoya in partnership with BairesDev, improving and creating user interfaces for various applications including the app inventory system, AI Agent design system, Data Recipients Hub, and custom design systems. Building scalable solutions using React.js, TypeScript, Next.js, Sass, and design systems like Tailwind and Material-UI, along with GSAP animations to deliver exceptional user experiences."
+        "jobTitle": "UX/UI Senior Developer",
+        "description": "Improved development-team efficiency by ~20% through reusable design systems and AI-assisted refactoring workflows (Cursor, OpenCode). Architected the design system and UI for Akoya's internal ecosystem — application inventory tools and AI agent interfaces — and upgraded authentication and service-connection UIs for usability and performance. Stack centered on React, TypeScript, and component-driven UI architecture."
       },
       "huge": {
-        "jobTitle": "Senior Developer",
-        "description": "Web development in front end for all the projects assigned in Huge inc using HTML, CSS, SASS, JavaScript and TypeScript using different frameworks such as React.js, Tailwind, Material, Sass, Gsap, Three.js."
+        "jobTitle": "Front End Senior Developer",
+        "description": "Engineered high-profile experiences with React, TypeScript, Next.js, and GSAP. Built the NBA 75th-anniversary portal, live player showcases, and high-traffic social forms. Tech Lead for Xfinity (NBC) HTML/React/GSAP/Three.js minigames on iPads across 150+ US stores. Delivered Stellantis launch portals, an automated React-to-Vanilla JS/HTML/CSS pipeline for Google Ads, and AbbVie's design-system migration from WordPress to React with new component libraries and dashboards."
       },
       "fincaraiz": {
-        "jobTitle": "Semi-senior developer / SEO analyst",
-        "description": "Web development using visual ASP.NET framework, C# language and SQL server databases , front end developing in the site migration using React and Nextjs , also using knowledge of Search Engine Optimization and data interpretation to improve the ranking of Fincaraiz.com.co"
+        "jobTitle": "Front End Senior Developer & SEO Analyst",
+        "description": "Led the strategic migration from ASP.NET/C# to React/Next.js, improving performance and wiring SEO with mobile deep links. Implemented dynamic keyword systems with Google Analytics and Search Console — ~50% organic traffic growth and 200%+ platform efficiency. Trained developers and analysts at partner portals (Mercadolibre Chile, Fotocasa Spain) on React architectures and SEO best practices."
       },
       "ismocol": {
         "jobTitle": "Systems Engineer",
-        "description": "Desktop software development with ASP.NET framework, Visual Basic language and SQL server databases, Development of the active and inventory control system of the warehouses, requisitions and purchase orders approval web app, mass emailing module for payroll information, work certificate double verification codification with QR code, responsive web app for material query"
+        "description": "Developed an ASP.NET/SQL Server control system for pipeline logistics, inventory, and purchase orders. Automated internal processes including a mass-mailing module for payroll and communications. Redesigned the corporate portal using a Material Design-based architecture."
       },
       "bucaramanga": {
-        "jobTitle": "Web developer",
-        "description": "Provide programming services and software development to improve activities related with procedures and services of online government policy and Web development in ASP.NET framework with C# language and SQL server databases for the technological platform of Bucaramanga city"
+        "jobTitle": "Web Developer",
+        "description": "Engineered a stratification certificate generation system that reduced related administrative costs by 100%. Built inventory systems including a homeless population census and a recovery database for public official records lost in a 1990s fire. Developed and maintained online government applications with ASP.NET, C#, and SQL Server."
       },
       "imagengroup": {
-        "jobTitle": "Systems assistant",
-        "description": "Maintenance and development of web pages"
+        "jobTitle": "Systems Assistant",
+        "description": "Maintained and developed corporate web pages, handling day-to-day content updates and frontend delivery with HTML, CSS, and JavaScript."
       }
-    }
+    },
+    "technologies": "Technologies"
   },
   "projects": {
     "otherWorks": "Other Works",
@@ -113,16 +115,17 @@
     }
   },
   "skills": {
-    "languages": "Languages",
-    "frameworks": "Frameworks",
+    "frontend": "Frontend & UI Architecture",
+    "backend": "Backend, Data & Cloud",
     "designSystems": "Design Systems",
-    "aiTools": "AI & Development Tools",
-    "tools": "Tools",
+    "aiTools": "AI & Productivity",
+    "toolsPerf": "Tools, SEO & Performance",
     "others": "Others"
   },
   "social": {
     "linkedin": "Visit my LinkedIn profile",
-    "github": "Visit my GitHub profile"
+    "github": "Visit my GitHub profile",
+    "whatsapp": "Contact me on WhatsApp"
   },
   "theme": {
     "selectTheme": "Select theme",
@@ -133,12 +136,17 @@
     "grape": "🍇 Grape"
   },
   "common": {
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "closeModal": "Close project preview"
   },
   "meta": {
     "title": "Andrés Felipe Jaimes Sánchez | Senior Frontend Developer & UI/UX Specialist",
-    "description": "Senior Frontend Developer & UI/UX Specialist. Computer Systems Engineer specializing in React, TypeScript, Next.js, and creating exceptional digital experiences.",
+    "description": "Senior Frontend Developer & UI/UX Specialist. 12+ years in React, TypeScript, Next.js, design systems, and AI-assisted workflows — building high-performance digital experiences.",
     "keywords": "frontend developer, react developer, typescript, next.js, UI/UX designer, web developer, software engineer, frontend engineer, react.js, javascript developer"
+  },
+  "footer": {
+    "tagline": "ready for the next commit",
+    "builtWith": "The Living Editor",
+    "contacts": "Contact links"
   }
 }
-

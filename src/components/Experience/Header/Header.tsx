@@ -5,11 +5,14 @@ import { HeaderProps } from "./Header.proptypes";
 const Header: FunctionComponent<HeaderProps> = ({ ...job }) => {
   return (
     <div className={css.container}>
-      <span className={css.colorYellow}> {job.initialDate}</span>
-      <span>{" <=> "}</span>
-      <span className={css.colorYellow}>{job.finalDate}</span>
-      <br />
-      <span className={css.job}>{job.job}</span>
+      <p className={css.range}>
+        <span className={css.date}>{job.initialDate}</span>
+        <span className={css.rangeOp} aria-hidden="true">
+          {" <=> "}
+        </span>
+        <span className={css.date}>{job.finalDate}</span>
+      </p>
+      <p className={css.role}>{job.job}</p>
     </div>
   );
 };

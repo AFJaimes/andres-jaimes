@@ -1,0 +1,172 @@
+@import "/assets/styles/styles.module.scss";
+
+.root {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: spacing(3);
+  background-color: var(--color-bg-main, $darkMain);
+  font-family: "Fira Code", monospace;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease;
+}
+
+.pane {
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  overflow: hidden;
+  background-color: var(--color-bg-strong, $darkStrong);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.codeLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: spacing(0.5);
+  padding: spacing(2) spacing(2.5);
+  background-color: var(--color-bg-main, $darkMain);
+  border-bottom: 1px solid var(--popup-border, #3e3e42);
+  font-size: spacing(2);
+  line-height: 1.45;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.kw {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+}
+
+.ident {
+  color: var(--color-accent-purple, $purple);
+  font-weight: 500;
+}
+
+.punct {
+  color: var(--color-text-primary, $white);
+}
+
+.comment {
+  color: var(--color-accent-green-dark, $greenDark);
+  font-weight: 400;
+}
+
+.statusBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: spacing(1.5) spacing(2.5);
+  min-height: spacing(5);
+  padding: spacing(1.25) spacing(2.5);
+  background-color: var(--color-accent-blue, $blue);
+  color: var(--color-bg-strong, $darkStrong);
+  font-size: spacing(1.7);
+  line-height: 1.3;
+}
+
+.statusGroup {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: spacing(1.5);
+  min-width: 0;
+}
+
+.statusItem {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing(0.75);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.statusDot {
+  font-size: spacing(1.25);
+  line-height: 1;
+}
+
+.credit {
+  margin: 0;
+  min-width: 0;
+  flex: 1 1 auto;
+  text-align: center;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.creditSep {
+  opacity: 0.75;
+}
+
+.creditMeta {
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.contacts {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: spacing(0.5) spacing(1.5);
+  min-width: 0;
+}
+
+.contactLink {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s ease, opacity 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+
+  &:hover {
+    border-bottom-color: currentColor;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-bg-strong, $darkStrong);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@media (max-width: 900px) {
+  .statusBar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: spacing(1.25);
+    padding: spacing(1.5) spacing(2);
+  }
+
+  .credit,
+  .contacts {
+    text-align: left;
+    justify-content: flex-start;
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .root {
+    padding: spacing(2);
+  }
+
+  .codeLine {
+    padding: spacing(1.5) spacing(2);
+    font-size: spacing(1.75);
+  }
+
+  .statusBar {
+    font-size: spacing(1.55);
+  }
+
+  .contactLink {
+    white-space: normal;
+  }
+}

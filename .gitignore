@@ -62,3 +62,19 @@ next-env.d.ts
 # custom
 *.old
 *.pack
+
+# Impeccable — keep PRODUCT.md, DESIGN.md, .impeccable/design.json,
+# .impeccable/live/config.json (and shared .impeccable/config.json) in git.
+# Ignore machine-local / session runtime only:
+.impeccable/config.local.json
+.impeccable/live/sessions/
+.impeccable/live/pending-manual-edits.json
+.impeccable/critique/
+
+# Impeccable skill installs (tooling, not product source)
+.cursor/skills/impeccable/
+.gemini/skills/impeccable/
+.opencode/skills/impeccable/
+.claude/skills/impeccable/
+.codex/skills/impeccable/
+.agents/skills/impeccable/

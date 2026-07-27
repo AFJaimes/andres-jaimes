@@ -1,8 +1,43 @@
 @import "/assets/styles/styles.module.scss";
 
 .root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: spacing(1.5);
   padding-top: spacing(3);
-  padding-left: spacing(3);
-  padding-right: spacing(3);
+  padding-left: spacing(2);
+  padding-right: spacing(2);
   text-align: center;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: spacing(9);
+    height: spacing(9);
+    border-radius: spacing(1);
+    transition: transform 0.2s ease, color 0.3s ease, background-color 0.2s ease;
+
+    svg {
+      font-size: 28px;
+      width: 1em;
+      height: 1em;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      background-color: var(--color-bg-light, $darkLight);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-accent-blue, $blue);
+      outline-offset: 2px;
+    }
+  }
 }

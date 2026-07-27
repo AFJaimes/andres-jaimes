@@ -10,21 +10,160 @@
   word-wrap: break-word;
 }
 
-.header {
-  margin-bottom: spacing(1);
+.pane {
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  overflow: hidden;
+  background-color: var(--color-bg-main, $darkMain);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.paneHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: spacing(2);
+  padding: spacing(1) spacing(2) 0;
+  background-color: var(--color-bg-strong, $darkStrong);
+  border-bottom: 1px solid var(--popup-border, #3e3e42);
+  font-family: "Fira Code", monospace;
+  font-size: spacing(1.75);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.paneTab {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing(1);
+  padding: spacing(1.25) spacing(2);
+  margin-bottom: -1px;
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-bottom-color: var(--color-bg-main, $darkMain);
+  border-radius: spacing(1) spacing(1) 0 0;
+  background-color: var(--color-bg-main, $darkMain);
+  color: var(--color-text-primary, $white);
   font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.tabDot {
+  width: spacing(1);
+  height: spacing(1);
+  border-radius: 50%;
+  background-color: var(--color-accent-green, $green);
+  flex-shrink: 0;
+}
+
+.paneMeta {
+  padding-bottom: spacing(1.25);
+  padding-right: spacing(0.5);
+  color: var(--color-text-secondary, $colorMain);
+  white-space: nowrap;
+}
+
+.editor {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+}
+
+.gutter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: spacing(2) spacing(1.5) spacing(2) spacing(2);
+  background-color: var(--color-bg-strong, $darkStrong);
+  border-right: 1px solid var(--popup-border, #3e3e42);
+  font-family: "Fira Code", monospace;
+  font-size: spacing(2);
+  line-height: 1.65;
+  user-select: none;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.lineNo {
+  color: var(--color-text-secondary, $colorMain);
+  opacity: 0.55;
+  min-width: 2ch;
+  text-align: right;
+}
+
+.code {
+  box-sizing: border-box;
+  width: 100%;
+  padding: spacing(2) spacing(3) spacing(2);
+  font-family: "Fira Code", monospace;
+  font-size: spacing(2);
+  line-height: 1.65;
+  min-width: 0;
+}
+
+.signature {
+  margin: 0 0 spacing(1.5);
+  font-size: clamp(#{spacing(2.5)}, 2.2vw, #{spacing(3.5)});
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.kw {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.component {
+  color: var(--color-component, $colorComponent);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.param {
   color: var(--color-accent-blue-light, $colorSecondary);
   transition: color 0.3s ease;
 }
 
+.op {
+  color: var(--color-text-primary, $white);
+  transition: color 0.3s ease;
+}
+
+.punct {
+  color: var(--color-text-secondary, $colorMain);
+}
+
+.returnLine {
+  margin-bottom: spacing(1);
+  font-size: spacing(2.5);
+  line-height: 1.5;
+}
+
+.body {
+  margin: 0;
+  width: 100%;
+  padding-left: spacing(2);
+  border-left: 1px solid var(--popup-border, #3e3e42);
+}
+
 .description {
+  margin: 0;
+  width: 100%;
+  max-width: none;
   color: var(--color-accent-yellow, $yellow);
-  padding-left: spacing(4);
+  font-size: spacing(2.25);
   font-weight: 400;
+  line-height: 1.7;
   transition: color 0.3s ease;
   overflow-wrap: break-word;
   word-wrap: break-word;
   word-break: break-word;
+}
+
+.stringOpen,
+.stringClose {
+  color: var(--color-accent-yellow, $yellow);
+  opacity: 0.55;
 }
 
 .animatedText {
@@ -32,7 +171,53 @@
   white-space: pre-wrap;
 }
 
-.key {
+.pointer {
+  display: inline;
+}
+
+.closers {
+  margin-top: spacing(1);
+  font-size: spacing(2.5);
+  line-height: 1.5;
+}
+
+.brace {
+  color: var(--color-accent-yellow, $yellow);
   font-weight: 500;
-  font-size: spacing(4);
+  font-size: spacing(3.5);
+  line-height: 1.2;
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 650px) {
+  .root {
+    padding: spacing(2);
+  }
+
+  .editor {
+    grid-template-columns: 1fr;
+  }
+
+  .gutter {
+    display: none;
+  }
+
+  .body {
+    padding-left: spacing(2);
+  }
+
+  .description {
+    font-size: spacing(2);
+  }
+
+  .paneMeta {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pane {
+    opacity: 1;
+    transform: none;
+  }
 }

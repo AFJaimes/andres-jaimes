@@ -1,36 +1,177 @@
 @import "/assets/styles/styles.module.scss";
 
 .root {
-  padding: spacing(0);
+  box-sizing: border-box;
+  padding: spacing(3);
   color: var(--color-text-primary, $white);
   background-color: var(--color-bg-strong, $darkStrong);
-  font-size: spacing(4);
-  font-weight: bold;
-  text-align: center;
-  padding-top: spacing(4);
+  text-align: left;
+  font-family: "Fira Code", monospace;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.titleContainer {
-  width: 100%;
-  padding: 0 spacing(4) spacing(4) spacing(4);
+.pane {
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  overflow: hidden;
+  background-color: var(--color-bg-main, $darkMain);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.title {
-  color: var(--color-accent-blue, $blue);
-  transition: color 0.3s ease;
-  font-size: spacing(4);
-  font-weight: bold;
-  margin: 0;
-  display: inline;
+.paneHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: spacing(2);
+  padding: spacing(1) spacing(2) 0;
+  background-color: var(--color-bg-strong, $darkStrong);
+  border-bottom: 1px solid var(--popup-border, #3e3e42);
+  font-size: spacing(1.75);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.titleSecondary {
-  color: var(--color-accent-green-dark, $greenDark);
-  transition: color 0.3s ease;
-}
-
-.gridContainer{
+.paneTab {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
+  gap: spacing(1);
+  padding: spacing(1.25) spacing(2);
+  margin-bottom: -1px;
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-bottom-color: var(--color-bg-main, $darkMain);
+  border-radius: spacing(1) spacing(1) 0 0;
+  background-color: var(--color-bg-main, $darkMain);
+  color: var(--color-text-primary, $white);
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.tabDot {
+  width: spacing(1);
+  height: spacing(1);
+  border-radius: 50%;
+  background-color: var(--color-accent-yellow, $yellow);
+  flex-shrink: 0;
+}
+
+.paneMeta {
+  padding-bottom: spacing(1.25);
+  padding-right: spacing(0.5);
+  color: var(--color-text-secondary, $colorMain);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.code {
+  padding: spacing(2.5) spacing(2) spacing(3);
+}
+
+.band {
+  & + & {
+    margin-top: spacing(4);
+    padding-top: spacing(3);
+    border-top: 1px solid var(--popup-border, #3e3e42);
+  }
+}
+
+.signature {
+  margin: 0 0 spacing(0.75);
+  font-size: clamp(#{spacing(2.75)}, 2.2vw, #{spacing(4)});
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text-primary, $white);
+}
+
+.signatureSecondary {
+  margin: 0 0 spacing(0.75);
+  font-size: clamp(#{spacing(2.5)}, 1.9vw, #{spacing(3.25)});
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--color-text-primary, $white);
+}
+
+.bandHint {
+  margin: 0 0 spacing(2.5);
+  font-size: spacing(2);
+  line-height: 1.4;
+  color: var(--color-text-secondary, $colorMain);
+}
+
+.kw {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.ident {
+  color: var(--color-accent-purple, $purple);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.op {
+  color: var(--color-text-primary, $white);
+  transition: color 0.3s ease;
+}
+
+.comment {
+  color: var(--color-accent-green-dark, $greenDark);
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.punct {
+  color: var(--color-text-secondary, $colorMain);
+}
+
+.gridContainer {
+  align-items: stretch;
+  justify-content: flex-start;
+  row-gap: spacing(3);
+}
+
+.cardSlot {
+  height: 100%;
+}
+
+.closers {
+  margin-top: spacing(1.5);
+  font-size: spacing(2.75);
+  line-height: 1.3;
+}
+
+.brace {
+  color: var(--color-text-primary, $white);
+  font-weight: 500;
+  font-size: spacing(3.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardSlot {
+    opacity: 1;
+  }
+
+  .pane {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .root {
+    padding: spacing(2);
+  }
+
+  .code {
+    padding: spacing(2) spacing(1.5) spacing(2.5);
+  }
+
+  .paneMeta {
+    font-size: spacing(1.5);
+  }
+
+  .band + .band {
+    margin-top: spacing(3);
+    padding-top: spacing(2.5);
+  }
 }

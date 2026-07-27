@@ -1,40 +1,42 @@
 {
   "header": {
     "softwareEngineer": "Ingeniero de Sistemas",
+    "uiUxSenior": "Desarrollador UI/UX Senior",
     "catLover": "Amante de los Gatos"
   },
   "about": {
-    "description": "Como Ingeniero de Sistemas con pasión por crear experiencias digitales excepcionales, me especializo en crear interfaces de usuario intuitivas y experiencias de usuario atractivas. Me especializo en la intersección entre el diseño y el desarrollo, donde doy vida a las ideas a través de código limpio y eficiente.\n\nMe motiva el desafío de transformar conceptos en aplicaciones visualmente impresionantes y funcionales. Ya sea construyendo animaciones interactivas, diseños responsivos o flujos de usuario fluidos, mi enfoque siempre está en crear experiencias memorables que deleiten a los usuarios mientras mantengo la excelencia técnica.\n\nMi enfoque combina tecnologías web modernas con resolución creativa de problemas, explorando constantemente nuevas herramientas y técnicas para ampliar los límites de lo que es posible en el desarrollo front-end. Creo que un gran código no solo debe funcionar perfectamente, sino también verse hermoso y sentirse intuitivo."
+    "description": "Desarrollador Frontend Senior e Ingeniero de Sistemas con más de 12 años de experiencia en arquitectura UI/UX, optimización de rendimiento y desarrollo web escalable. Me especializo en React, TypeScript y Next.js, e integro flujos con IA (Cursor, OpenCode) para acelerar la entrega sin sacrificar el craft.\n\nMe motiva transformar conceptos en aplicaciones de alto rendimiento y visualmente precisas para marcas globales — desde design systems y experiencias con motion hasta SEO medible y eficiencia operativa.\n\nMi enfoque combina tecnologías web modernas con resolución creativa de problemas. Creo que un gran código no solo debe funcionar perfectamente, sino también verse hermoso y sentirse intuitivo."
   },
   "experience": {
     "today": "HOY",
     "workExperience": "Experiencia Laboral",
     "jobs": {
       "bairesdev": {
-        "jobTitle": "Desarrollador Frontend Senior",
-        "description": "Desarrollo y asistencia en proyectos para Akoya en asociación con BairesDev, mejorando y creando interfaces de usuario para diversas aplicaciones incluyendo el sistema de inventario de aplicaciones, sistema de diseño de Agente de IA, Hub de Receptores de Datos y sistemas de diseño personalizados. Construcción de soluciones escalables usando React.js, TypeScript, Next.js, Sass y sistemas de diseño como Tailwind y Material-UI, junto con animaciones GSAP para entregar experiencias de usuario excepcionales."
+        "jobTitle": "Desarrollador UX/UI Senior",
+        "description": "Mejoré la eficiencia del equipo de desarrollo ~20% con design systems reutilizables y flujos de refactorización asistidos por IA (Cursor, OpenCode). Arquitecté el design system y la UI del ecosistema interno de Akoya — inventario de aplicaciones e interfaces de agentes de IA — y mejoré las UIs de autenticación y conexión de servicios en usabilidad y rendimiento. Stack centrado en React, TypeScript y arquitectura UI basada en componentes."
       },
       "huge": {
-        "jobTitle": "Desarrollador Senior",
-        "description": "Desarrollo web en front end para todos los proyectos asignados en Huge inc usando HTML, CSS, SASS, JavaScript y TypeScript usando diferentes frameworks como React.js, Tailwind, Material, Sass, Gsap, Three.js."
+        "jobTitle": "Desarrollador Front End Senior",
+        "description": "Desarrollé experiencias de alto perfil con React, TypeScript, Next.js y GSAP. Construí el portal del 75º aniversario de la NBA, showcases de jugadores en vivo y formularios sociales de alto tráfico. Tech Lead de minijuegos HTML/React/GSAP/Three.js para Xfinity (NBC) en iPads de 150+ tiendas en EE. UU. Entregué portales de lanzamiento Stellantis, un pipeline automatizado React → Vanilla JS/HTML/CSS para Google Ads, y la migración del design system de AbbVie de WordPress a React con nuevas librerías de componentes y dashboards."
       },
       "fincaraiz": {
-        "jobTitle": "Desarrollador Semi-senior / Analista SEO",
-        "description": "Desarrollo web usando framework ASP.NET visual, lenguaje C# y bases de datos SQL server, desarrollo front end en la migración del sitio usando React y Nextjs, también usando conocimiento de Optimización de Motores de Búsqueda e interpretación de datos para mejorar el ranking de Fincaraiz.com.co"
+        "jobTitle": "Desarrollador Front End Senior y Analista SEO",
+        "description": "Lideré la migración estratégica de ASP.NET/C# a React/Next.js, mejorando rendimiento e integrando SEO con deep links móviles. Implementé sistemas dinámicos de keywords con Google Analytics y Search Console — ~50% más tráfico orgánico y +200% de eficiencia de plataforma. Capacité a desarrolladores y analistas de portales partner (Mercadolibre Chile, Fotocasa España) en arquitecturas React y buenas prácticas SEO."
       },
       "ismocol": {
         "jobTitle": "Ingeniero de Sistemas",
-        "description": "Desarrollo de software de escritorio con framework ASP.NET, lenguaje Visual Basic y bases de datos SQL server, Desarrollo del sistema de control activo e inventario de los almacenes, aplicación web de aprobación de requisiciones y órdenes de compra, módulo de envío masivo de correos para información de nómina, codificación de doble verificación de certificados de trabajo con código QR, aplicación web responsiva para consulta de materiales"
+        "description": "Desarrollé un sistema de control en ASP.NET/SQL Server para logística de ductos, inventario y órdenes de compra. Automaticé procesos internos, incluido un módulo de correo masivo para nómina y comunicaciones. Rediseñé el portal corporativo con una arquitectura basada en Material Design."
       },
       "bucaramanga": {
         "jobTitle": "Desarrollador web",
-        "description": "Proporcionar servicios de programación y desarrollo de software para mejorar actividades relacionadas con procedimientos y servicios de política gubernamental en línea y desarrollo web en framework ASP.NET con lenguaje C# y bases de datos SQL server para la plataforma tecnológica de la ciudad de Bucaramanga"
+        "description": "Desarrollé un sistema de generación de certificados de estratificación que redujo en 100% costos administrativos relacionados. Creé sistemas de inventario, incluido un censo de población en situación de calle y una base de recuperación de registros de funcionarios públicos perdidos en un incendio de los 90. Desarrollé y mantuve aplicaciones de gobierno en línea con ASP.NET, C# y SQL Server."
       },
       "imagengroup": {
         "jobTitle": "Asistente de sistemas",
-        "description": "Mantenimiento y desarrollo de páginas web"
+        "description": "Mantuve y desarrollé páginas web corporativas, con actualizaciones cotidianas y entrega frontend en HTML, CSS y JavaScript."
       }
-    }
+    },
+    "technologies": "Tecnologías"
   },
   "projects": {
     "otherWorks": "Otros Trabajos",
@@ -113,16 +115,17 @@
     }
   },
   "skills": {
-    "languages": "Lenguajes",
-    "frameworks": "Frameworks",
+    "frontend": "Frontend y Arquitectura UI",
+    "backend": "Backend, Datos y Cloud",
     "designSystems": "Sistemas de Diseño",
-    "aiTools": "IA y Herramientas de Desarrollo",
-    "tools": "Herramientas",
+    "aiTools": "IA y Productividad",
+    "toolsPerf": "Tools, SEO y Performance",
     "others": "Otros"
   },
   "social": {
     "linkedin": "Visita mi perfil de LinkedIn",
-    "github": "Visita mi perfil de GitHub"
+    "github": "Visita mi perfil de GitHub",
+    "whatsapp": "Contáctame por WhatsApp"
   },
   "theme": {
     "selectTheme": "Seleccionar tema",
@@ -133,12 +136,17 @@
     "grape": "🍇 Uva"
   },
   "common": {
-    "skipToContent": "Saltar al contenido principal"
+    "skipToContent": "Saltar al contenido principal",
+    "closeModal": "Cerrar vista previa del proyecto"
   },
   "meta": {
     "title": "Andrés Felipe Jaimes Sánchez | Desarrollador Frontend Senior y Especialista en UI/UX",
-    "description": "Desarrollador Frontend Senior y Especialista en UI/UX. Ingeniero de Sistemas especializado en React, TypeScript, Next.js y creación de experiencias digitales excepcionales.",
+    "description": "Desarrollador Frontend Senior y Especialista en UI/UX. Más de 12 años en React, TypeScript, Next.js, design systems y flujos con IA — creando experiencias digitales de alto rendimiento.",
     "keywords": "desarrollador frontend, desarrollador react, typescript, next.js, diseñador UI/UX, desarrollador web, ingeniero de software, ingeniero frontend, react.js, desarrollador javascript"
+  },
+  "footer": {
+    "tagline": "listo para el siguiente commit",
+    "builtWith": "The Living Editor",
+    "contacts": "Enlaces de contacto"
   }
 }
-

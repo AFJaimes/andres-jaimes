@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-27T15:58:00.000Z",
+  "title": "Design System: afjaimes",
+  "extensions": {
+    "colorMeta": {
+      "bg-main": {
+        "role": "neutral",
+        "displayName": "Editor Main",
+        "canonical": "#1e1e1e",
+        "tonalRamp": ["#0f0f0f", "#1e1e1e", "#2d2d30", "#3e3e42", "#5a5a5a", "#858585", "#b0b0b0", "#e8e8e8"]
+      },
+      "bg-strong": {
+        "role": "neutral",
+        "displayName": "Editor Strong",
+        "canonical": "#252526",
+        "tonalRamp": ["#121213", "#1a1a1b", "#252526", "#2d2d30", "#3e3e42", "#5a5a5a", "#969696", "#d4d4d4"]
+      },
+      "bg-light": {
+        "role": "neutral",
+        "displayName": "Editor Light",
+        "canonical": "#2d2d30",
+        "tonalRamp": ["#1a1a1c", "#222224", "#2d2d30", "#3e3e42", "#4e4e4e", "#6a6a6a", "#a0a0a0", "#dedede"]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Code Text",
+        "canonical": "#d4d4d4",
+        "tonalRamp": ["#3a3a3a", "#5a5a5a", "#858585", "#969696", "#b0b0b0", "#d4d4d4", "#e8e8e8", "#f5f5f5"]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Muted Code",
+        "canonical": "#969696",
+        "tonalRamp": ["#3e3e42", "#5a5a5a", "#6e6e6e", "#858585", "#969696", "#b0b0b0", "#cccccc", "#e8e8e8"]
+      },
+      "terminal-teal": {
+        "role": "primary",
+        "displayName": "Terminal Teal",
+        "canonical": "#4ec9b0",
+        "tonalRamp": ["#0f3d35", "#1a6b5a", "#2a9a80", "#4ec9b0", "#6ee7b7", "#84c7ad", "#b8f0dc", "#e6fff6"]
+      },
+      "terminal-teal-dark": {
+        "role": "primary",
+        "displayName": "Comment Green",
+        "canonical": "#6a9955",
+        "tonalRamp": ["#1e2e18", "#2f4a28", "#4a7040", "#6a9955", "#84c7ad", "#a3d48f", "#c8e8b8", "#eef8e8"]
+      },
+      "keyword-blue": {
+        "role": "secondary",
+        "displayName": "Keyword Blue",
+        "canonical": "#569cd6",
+        "tonalRamp": ["#0d2a45", "#1a4a75", "#2f6fa8", "#569cd6", "#7eb8e8", "#9cdcfe", "#c5e8ff", "#eaf6ff"]
+      },
+      "prop-blue": {
+        "role": "secondary",
+        "displayName": "Prop Blue",
+        "canonical": "#9cdcfe",
+        "tonalRamp": ["#1a3a50", "#2f5f80", "#4a8ab0", "#6bb3e8", "#9cdcfe", "#b8e8ff", "#d4f2ff", "#f0faff"]
+      },
+      "import-purple": {
+        "role": "tertiary",
+        "displayName": "Import Purple",
+        "canonical": "#c586c0",
+        "tonalRamp": ["#3a1f38", "#5a3560", "#805090", "#c586c0", "#d4a8d0", "#e0c0dc", "#f0dcf0", "#faf0fa"]
+      },
+      "string-yellow": {
+        "role": "tertiary",
+        "displayName": "String Yellow",
+        "canonical": "#dcdcaa",
+        "tonalRamp": ["#3a3a1a", "#5a5a30", "#8a8a50", "#b0b070", "#dcdcaa", "#e8e8c0", "#f2f2d8", "#fafaf0"]
+      },
+      "error-coral": {
+        "role": "tertiary",
+        "displayName": "Error Coral",
+        "canonical": "#f48771",
+        "tonalRamp": ["#4a1e18", "#6c3028", "#a04038", "#d16969", "#f48771", "#f8a898", "#fbc8c0", "#feeeea"]
+      },
+      "error-coral-dark": {
+        "role": "tertiary",
+        "displayName": "Error Coral Dark",
+        "canonical": "#d16969",
+        "tonalRamp": ["#3a1818", "#5a2828", "#8a4040", "#d16969", "#f48771", "#f8a898", "#fbc8c0", "#feeeea"]
+      },
+      "comment-green": {
+        "role": "neutral",
+        "displayName": "Comment Green",
+        "canonical": "#6a9955",
+        "tonalRamp": ["#1e2e18", "#2f4a28", "#4a7040", "#6a9955", "#84c7ad", "#a3d48f", "#c8e8b8", "#eef8e8"]
+      },
+      "chip-bg": {
+        "role": "neutral",
+        "displayName": "Chip Background",
+        "canonical": "#252526",
+        "tonalRamp": ["#121213", "#1a1a1b", "#252526", "#2d2d30", "#3e3e42", "#5a5a5a", "#969696", "#d4d4d4"]
+      },
+      "popup-border": {
+        "role": "neutral",
+        "displayName": "Panel Border",
+        "canonical": "#3e3e42",
+        "tonalRamp": ["#1e1e1e", "#2d2d30", "#3e3e42", "#4e4e4e", "#6a6a6a", "#969696", "#b0b0b0", "#d4d4d4"]
+      },
+      "popup-link": {
+        "role": "primary",
+        "displayName": "Popup Link",
+        "canonical": "#4ec9b0",
+        "tonalRamp": ["#0f3d35", "#1a6b5a", "#2a9a80", "#4ec9b0", "#6ee7b7", "#84c7ad", "#b8f0dc", "#e6fff6"]
+      },
+      "popup-link-hover": {
+        "role": "primary",
+        "displayName": "Popup Link Hover",
+        "canonical": "#6ee7b7",
+        "tonalRamp": ["#0f3d35", "#1a6b5a", "#2a9a80", "#4ec9b0", "#6ee7b7", "#84c7ad", "#b8f0dc", "#e6fff6"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Header name lockup (<Name/>)." },
+      "headline": { "displayName": "Headline", "purpose": "Projects and strong section titles." },
+      "title": { "displayName": "Title", "purpose": "Skills JSON titles and modal titles." },
+      "body": { "displayName": "Body", "purpose": "About copy, job text, skill lines." },
+      "label": { "displayName": "Label", "purpose": "ThemeBar, chips, compact controls." }
+    },
+    "shadows": [
+      {
+        "name": "menu-float",
+        "value": "0 4px 12px rgba(0, 0, 0, 0.3)",
+        "purpose": "ThemeBar and compact dropdown menus."
+      },
+      {
+        "name": "modal-float",
+        "value": "0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px #3e3e42",
+        "purpose": "Project IDE popup elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "theme-ease",
+        "value": "0.3s ease",
+        "purpose": "Theme color/background transitions on root and panels."
+      },
+      {
+        "name": "control-ease",
+        "value": "0.2s ease",
+        "purpose": "Button hover, menu item, and focus transitions."
+      },
+      {
+        "name": "menu-slide",
+        "value": "0.2s ease-out",
+        "purpose": "Dropdown slideDown entrance."
+      },
+      {
+        "name": "modal-enter",
+        "value": "0.3s ease-out",
+        "purpose": "Modal fade + slideUp/scale entrance."
+      },
+      {
+        "name": "hover-lift",
+        "value": "translateY(-1px)",
+        "purpose": "Tactile lift on ThemeBar primary controls."
+      }
+    ],
+    "breakpoints": [
+      { "name": "header-narrow", "value": "570px" },
+      { "name": "timeline-stack", "value": "650px" },
+      { "name": "content-max", "value": "1200px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Theme Select Button",
+      "kind": "button",
+      "refersTo": "button-theme",
+      "description": "ThemeBar control — IDE chrome with Terminal Teal border and tactile hover invert.",
+      "html": "<button type=\"button\" class=\"ds-btn-theme\">🌙 Dark <span class=\"ds-btn-theme-arrow\">▾</span></button>",
+      "css": ".ds-btn-theme { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #2d2d30; border: 1px solid #4ec9b0; border-radius: 6px; color: #d4d4d4; font-family: \"Fira Code\", monospace; font-size: 12px; cursor: pointer; transition: all 0.2s ease; } .ds-btn-theme:hover { background: #4ec9b0; color: #252526; transform: translateY(-1px); } .ds-btn-theme:focus-visible { outline: 2px solid #569cd6; outline-offset: 2px; } .ds-btn-theme-arrow { opacity: 0.7; font-size: 9px; }"
+    },
+    {
+      "name": "Theme Select Button Hover",
+      "kind": "button",
+      "refersTo": "button-theme-hover",
+      "description": "Hover invert of ThemeBar control — Terminal Teal fill.",
+      "html": "<button type=\"button\" class=\"ds-btn-theme-hover\">🌙 Dark <span aria-hidden=\"true\">▾</span></button>",
+      "css": ".ds-btn-theme-hover { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #4ec9b0; border: 1px solid #4ec9b0; border-radius: 6px; color: #252526; font-family: \"Fira Code\", monospace; font-size: 12px; cursor: pointer; transform: translateY(-1px); }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip-skill",
+      "description": "Inline skill token inside JSON-shaped Skills panel.",
+      "html": "<span class=\"ds-chip-skill\">TypeScript</span>",
+      "css": ".ds-chip-skill { display: inline-block; background: #252526; color: #4ec9b0; font-family: \"Fira Code\", monospace; font-size: 13px; font-weight: 400; padding: 5px 7px; border-radius: 6px; margin: 0 2px 3px 0; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "card-project",
+      "description": "Clickable project tile with Terminal Teal chrome border.",
+      "html": "<article class=\"ds-card-project\"><div class=\"ds-card-project-media\"></div><p class=\"ds-card-project-label\">NBA 75th anniversary pages</p></article>",
+      "css": ".ds-card-project { background: #2d2d30; border: 2px solid #4ec9b0; border-radius: 24px; padding: 12px 12px 6px; color: #c586c0; font-family: \"Fira Code\", monospace; font-size: 15px; cursor: pointer; transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.2s ease; } .ds-card-project:hover { transform: translateY(-2px); } .ds-card-project:focus-visible { outline: 2px solid #569cd6; outline-offset: 2px; } .ds-card-project-media { height: 120px; border-radius: 12px; background: #252526; margin-bottom: 8px; } .ds-card-project-label { margin: 0; font-weight: 400; }"
+    },
+    {
+      "name": "IDE Popup Shell",
+      "kind": "custom",
+      "refersTo": "popup-modal",
+      "description": "VS Code–style project detail modal with header chrome and teal links.",
+      "html": "<div class=\"ds-popup\"><header class=\"ds-popup-header\"><h2 class=\"ds-popup-title\">Project detail</h2><button type=\"button\" class=\"ds-popup-close\" aria-label=\"Close\">✕</button></header><div class=\"ds-popup-body\"><a class=\"ds-popup-link\" href=\"#\">Open case</a></div></div>",
+      "css": ".ds-popup { width: 100%; max-width: 480px; background: #252526; border: 1px solid #3e3e42; border-radius: 8px; box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px #3e3e42; overflow: hidden; font-family: \"Fira Code\", monospace; } .ds-popup-header { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; background: #2d2d30; border-bottom: 1px solid #3e3e42; } .ds-popup-title { margin: 0; font-size: 1.25rem; font-weight: 500; color: #cccccc; } .ds-popup-close { width: 32px; height: 32px; border: none; border-radius: 4px; background: transparent; color: #969696; cursor: pointer; transition: all 0.2s ease; } .ds-popup-close:hover { background: #1e1e1e; color: #f48771; } .ds-popup-close:focus-visible { outline: 2px solid #569cd6; outline-offset: 2px; } .ds-popup-body { padding: 24px; background: #252526; color: #d4d4d4; } .ds-popup-link { color: #4ec9b0; text-decoration: none; transition: color 0.2s ease; } .ds-popup-link:hover { color: #6ee7b7; }"
+    },
+    {
+      "name": "Skip Link",
+      "kind": "nav",
+      "refersTo": "skip-link",
+      "description": "Accessibility skip control using Keyword Blue fill and Terminal Teal focus.",
+      "html": "<a class=\"ds-skip-link\" href=\"#main-content\">Skip to main content</a>",
+      "css": ".ds-skip-link { display: inline-block; background: #569cd6; color: #d4d4d4; padding: 8px 16px; text-decoration: none; font-family: \"Fira Code\", monospace; font-weight: 500; border-radius: 4px; transition: background-color 0.2s ease; } .ds-skip-link:hover { filter: brightness(1.08); } .ds-skip-link:focus-visible { outline: 2px solid #4ec9b0; outline-offset: 2px; }"
+    },
+    {
+      "name": "ThemeBar",
+      "kind": "nav",
+      "refersTo": "button-theme",
+      "description": "Fixed top IDE chrome bar with Terminal Teal hairline.",
+      "html": "<nav class=\"ds-themebar\" aria-label=\"Theme and language\"><div class=\"ds-themebar-inner\"><button type=\"button\" class=\"ds-btn-theme\">☀️ Light</button><button type=\"button\" class=\"ds-btn-theme\">EN</button></div></nav>",
+      "css": ".ds-themebar { background: #252526; border-bottom: 1px solid #4ec9b0; padding: 6px 0; font-family: \"Fira Code\", monospace; } .ds-themebar-inner { max-width: 1200px; margin: 0 auto; padding: 0 18px; display: flex; justify-content: flex-end; gap: 12px; } .ds-btn-theme { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #2d2d30; border: 1px solid #4ec9b0; border-radius: 6px; color: #d4d4d4; font-family: \"Fira Code\", monospace; font-size: 12px; cursor: pointer; transition: all 0.2s ease; } .ds-btn-theme:hover { background: #4ec9b0; color: #252526; transform: translateY(-1px); } .ds-btn-theme:focus-visible { outline: 2px solid #569cd6; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Living Editor",
+    "overview": "The portfolio reads as an open IDE: Fira Code, syntax-colored copy, JSON/JSX-shaped sections, and VS Code–familiar chrome. The point is not a static theme mock — it is to prove senior UX/UI craft through polish and micro-animation so the editor feels alive, not dull.\n\nAtmosphere is a deliberate mix: playful-nerd personality (cat lover, keyboard toys, playgrounds) held inside a sober technical frame. Surfaces stay calm; interaction is where the work shows off.\n\nReject flat, lifeless “résumé templates.” Reject generic recruiter-card portfolios and SaaS landing tropes (stock heroes, pill clusters, empty stat strips). Prefer technically impressive motion and visual punch that still respects the editor metaphor.",
+    "keyCharacteristics": [
+      "IDE / VS Code visual language as the durable identity",
+      "Monospace-only type (Fira Code) with syntax-role color",
+      "Four themes (dark default, light, walnut, grape) sharing the same roles",
+      "Flat layout surfaces; lift and micro-motion on interactive elements",
+      "Tactile, immediate hover/focus feedback"
+    ],
+    "rules": [
+      {
+        "name": "The Syntax Role Rule",
+        "body": "Color encodes code grammar (keyword, prop, string, component, import), not arbitrary decoration. Reuse the role; do not invent a fifth accent for a new section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Terminal Teal Spotlight Rule",
+        "body": "Terminal Teal marks interactive or “component” moments. It should not flood large background fields.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Stack Rule",
+        "body": "No Inter, system UI, or display serif. If it is not Fira Code (or monospace fallback), it is out of system.",
+        "section": "typography"
+      },
+      {
+        "name": "The Code-As-Content Rule",
+        "body": "Section chrome may literally look like code (const About, JSON braces, JSX tags). Preserve that metaphor when extending.",
+        "section": "typography"
+      },
+      {
+        "name": "The Six-Pixel Grid Rule",
+        "body": "Prefer multiples of 6px from the spacing() helper; avoid one-off rem stacks that break the IDE rhythm.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Layout / Living Interaction Rule",
+        "body": "Page structure stays flat. Lift, blur, and travel animations belong on interactive elements and overlays so the editor feels alive without becoming a card festival.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Chrome Border Rule",
+        "body": "Prefer crisp 1–2px borders in theme tokens over heavy radius or gradient strokes for primary UI chrome.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the IDE metaphor (syntax color roles, monospace, editor chrome) as the system spine.",
+      "Do use Terminal Teal for interactive/component accents and Keyword Blue for titles/focus.",
+      "Do animate interaction (hover lift, menu slide, modal entrance, GSAP where already used) so surfaces feel alive.",
+      "Do space with the 6px spacing() scale and theme CSS variables (--color-*, --popup-*).",
+      "Do support all four themes by changing tokens, not one-off hex in components."
+    ],
+    "donts": [
+      "Don't ship flat, static blocks with no hover/focus/entry motion — boredom is an explicit anti-goal.",
+      "Don't introduce a second type family or a generic SaaS/recruiter card aesthetic.",
+      "Don't invent case studies, metrics, or contact channels outside PRODUCT.md evidence.",
+      "Don't flood backgrounds with Terminal Teal or Error Coral; keep accents sparse and semantic.",
+      "Don't rely on layout drop shadows for section stacking; reserve elevation for overlays and interactive lift."
+    ]
+  }
+}

@@ -1,50 +1,41 @@
 @import "/assets/styles/styles.module.scss";
 
 .root {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  background-color: var(--color-bg-strong, $darkStrong);
-  border-bottom: 1px solid var(--color-accent-green, $green);
-  padding: spacing(1) 0;
-  transition: background-color 0.3s ease, border-color 0.3s ease;
-}
-
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 spacing(3);
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: spacing(2);
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: spacing(1);
+  max-width: 100%;
+  min-width: 0;
 }
 
 .dropdown {
   position: relative;
+  min-width: 0;
 }
 
 .selectButton {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: spacing(1);
-  padding: spacing(1) spacing(2);
-  background-color: var(--color-bg-light, $darkLight);
-  border: 1px solid var(--color-accent-green, $green);
+  min-height: spacing(5);
+  max-width: 100%;
+  padding: spacing(0.75) spacing(1.5);
+  background-color: var(--color-bg-main, $darkMain);
+  border: 1px solid var(--popup-border, #3e3e42);
   border-radius: spacing(1);
   color: var(--color-text-primary, $white);
   cursor: pointer;
   font-family: "Fira Code", monospace;
-  font-size: spacing(2);
-  transition: all 0.2s ease;
-  min-width: 120px;
-  justify-content: space-between;
+  font-size: spacing(1.75);
+  line-height: 1.2;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease, transform 0.2s ease;
 
   &:hover {
-    background-color: var(--color-accent-green, $green);
-    color: var(--color-bg-strong, $darkStrong);
+    border-color: var(--color-accent-green, $green);
+    color: var(--color-accent-green, $green);
     transform: translateY(-1px);
   }
 
@@ -52,35 +43,49 @@
     transform: translateY(0);
   }
 
-  &:focus {
+  &:focus-visible {
     outline: 2px solid var(--color-accent-blue, $blue);
     outline-offset: 2px;
   }
+
+  &[aria-expanded="true"] {
+    border-color: var(--color-accent-green, $green);
+    background-color: var(--color-bg-light, $darkLight);
+  }
 }
 
-.icon {
-  font-size: spacing(2);
-  line-height: 1;
+.key {
+  color: var(--color-accent-blue, $blue);
+  font-weight: 500;
+}
+
+.value {
+  color: var(--color-accent-yellow, $yellow);
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
+  min-width: 0;
 }
 
 .arrow {
   font-size: spacing(1.5);
   opacity: 0.7;
-  transition: transform 0.2s ease;
+  color: var(--color-text-secondary, $colorMain);
+  flex-shrink: 0;
 }
 
 .dropdownMenu {
   position: absolute;
   top: calc(100% + spacing(0.5));
   right: 0;
+  min-width: 148px;
+  max-width: min(90vw, 220px);
   background-color: var(--color-bg-light, $darkLight);
-  border: 1px solid var(--color-accent-green, $green);
+  border: 1px solid var(--popup-border, #3e3e42);
   border-radius: spacing(1);
-  min-width: 120px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   overflow: hidden;
-  z-index: 1001;
+  z-index: 1100;
   animation: slideDown 0.2s ease-out;
 }
 
@@ -96,7 +101,9 @@
 }
 
 .menuItem {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: spacing(1.5);
   width: 100%;
   padding: spacing(1.5) spacing(2);
   background-color: transparent;
@@ -104,9 +111,9 @@
   color: var(--color-text-primary, $white);
   cursor: pointer;
   font-family: "Fira Code", monospace;
-  font-size: spacing(2);
+  font-size: spacing(1.75);
   text-align: left;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 
   &:hover {
     background-color: var(--color-accent-green, $green);
@@ -119,9 +126,47 @@
     font-weight: 500;
   }
 
-  &:focus {
+  &:focus-visible {
     outline: 2px solid var(--color-accent-blue, $blue);
     outline-offset: -2px;
   }
 }
 
+.menuKey {
+  color: var(--color-accent-blue-light, $colorSecondary);
+  min-width: spacing(3);
+}
+
+.menuLabel {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.menuItem:hover .menuKey,
+.menuItem.active .menuKey {
+  color: inherit;
+}
+
+@media (max-width: 759px) {
+  .root {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .selectButton {
+    min-height: spacing(4.5);
+    padding: spacing(0.6) spacing(1.25);
+    font-size: spacing(1.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dropdownMenu {
+    animation: none;
+  }
+
+  .selectButton:hover {
+    transform: none;
+  }
+}

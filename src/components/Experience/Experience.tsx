@@ -20,7 +20,7 @@ const Experience: FunctionComponent = () => {
   const { t } = useLanguage();
   const sectionRef = useRef<HTMLElement>(null);
   const paneRef = useRef<HTMLDivElement>(null);
-  const jobRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const jobRefs = useRef<(HTMLElement | null)[]>([]);
   const hasAnimatedRef = useRef(false);
   const roleCount = experience.length;
 
@@ -48,7 +48,7 @@ const Experience: FunctionComponent = () => {
           if (!entry.isIntersecting || hasAnimatedRef.current) return;
           hasAnimatedRef.current = true;
 
-          const rows = jobRefs.current.filter(Boolean) as HTMLDivElement[];
+          const rows = jobRefs.current.filter(Boolean) as HTMLElement[];
           const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
 
           if (paneRef.current) {

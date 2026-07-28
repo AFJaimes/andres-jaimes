@@ -31,7 +31,7 @@
   border-bottom: 1px solid var(--color-accent-green, $green);
   background-color: var(--color-bg-strong, $darkStrong);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-  overflow-x: hidden;
+  overflow: visible;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
@@ -47,6 +47,7 @@
   padding: spacing(1.25) spacing(3);
   background-color: var(--color-bg-strong, $darkStrong);
   border-bottom: 1px solid var(--popup-border, #3e3e42);
+  overflow: visible;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
@@ -63,9 +64,10 @@
 }
 
 .themeDock {
-  flex: 0 1 auto;
+  flex: 0 0 auto;
   min-width: 0;
   max-width: 100%;
+  overflow: visible;
 }
 
 .traffic {

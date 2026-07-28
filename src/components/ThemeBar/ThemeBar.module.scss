@@ -4,10 +4,11 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: spacing(1);
   max-width: 100%;
   min-width: 0;
+  overflow: visible;
 }
 
 .dropdown {
@@ -152,6 +153,7 @@
   .root {
     justify-content: flex-start;
     width: 100%;
+    flex-wrap: wrap;
   }
 
   .selectButton {

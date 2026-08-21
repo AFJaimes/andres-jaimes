@@ -24,6 +24,7 @@ import Akoya from "./Akoya/Akoya";
 import UiUxPlaybook from "./UiUxPlaybook/UiUxPlaybook";
 import Coltcg from "./Coltcg/Coltcg";
 import Matria from "./Matria/Matria";
+import VirtualPetEvolved from "./VirtualPetEvolved/VirtualPetEvolved";
 
 type ProjectCard = {
   key: string;
@@ -109,6 +110,13 @@ const Projects: FunctionComponent = () => {
   ];
 
   const hobbyProjects: ProjectCard[] = [
+    {
+      key: "virtualPet",
+      image: "/virtual-pet-evolved.png",
+      text: t("projects.virtualPet.text"),
+      title: t("projects.virtualPet.title"),
+      component: <VirtualPetEvolved />,
+    },
     {
       key: "arraysObjects",
       image: "/arraysScreenshot.png",

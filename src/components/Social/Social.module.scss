@@ -41,3 +41,19 @@
     }
   }
 }
+
+.colorBlue {
+  color: var(--color-accent-blue, $blue);
+}
+
+.colorMain {
+  color: var(--color-text-secondary, $colorMain);
+}
+
+.colorYellow {
+  color: var(--color-accent-yellow, $yellow);
+}
+
+.colorGreen {
+  color: var(--color-accent-green, $green);
+}

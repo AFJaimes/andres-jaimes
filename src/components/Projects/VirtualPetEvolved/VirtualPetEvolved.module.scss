@@ -1,0 +1,81 @@
+@import "/assets/styles/styles.module.scss";
+
+.root {
+  padding: spacing(3);
+  background-color: var(--popup-bg-editor, #252526);
+  color: var(--popup-text-primary, #cccccc);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.text {
+  margin-bottom: spacing(2);
+  color: var(--popup-text-primary, #cccccc);
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.link {
+  display: inline-block;
+  margin-bottom: spacing(3);
+  color: var(--popup-link, #4ec9b0);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: var(--popup-link-hover, #6ee7b7);
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-accent-blue, $blue);
+    outline-offset: 2px;
+  }
+}
+
+.widgetFrame {
+  width: 100%;
+  max-width: 552px;
+  margin: 0 auto spacing(3);
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  overflow: hidden;
+  background-color: var(--color-bg-main, $darkMain);
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 167px;
+    border: 0;
+  }
+}
+
+.playFrame {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  border: 1px solid var(--popup-border, #3e3e42);
+  border-radius: spacing(1);
+  overflow: hidden;
+  background-color: var(--color-bg-main, $darkMain);
+  aspect-ratio: 960 / 548;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .root {
+    padding: spacing(2);
+  }
+
+  .widgetFrame iframe {
+    height: 150px;
+  }
+}

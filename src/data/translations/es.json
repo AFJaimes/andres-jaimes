@@ -112,6 +112,16 @@
       "linkText": "https://matria-arq.vercel.app/es",
       "ariaLabel": "Visitar el sitio web de Matria Arq",
       "imageAlt": "Captura de pantalla de la página principal de Matria Arq"
+    },
+    "virtualPet": {
+      "text": "Virtual Pet - Evolved -> Unity / itch.io",
+      "title": "Virtual Pet - Evolved",
+      "description": "Virtual pet pixel en Early Access gratuito: cría un compañero digital que necesita cuidado, entrenamiento y combates mientras evoluciona. Hecho con Unity — vibes de mascota de bolsillo, loop de cuidado vivo, progreso offline, batallas con skills y sprites hechos a mano.",
+      "linkText": "Jugar en itch.io",
+      "ariaLabel": "Abrir Virtual Pet - Evolved en itch.io",
+      "widgetTitle": "Widget de itch.io de Virtual Pet - Evolved",
+      "playTitle": "Jugar Virtual Pet - Evolved",
+      "imageAlt": "Arte de portada de Virtual Pet - Evolved"
     }
   },
   "skills": {
@@ -125,7 +135,8 @@
   "social": {
     "linkedin": "Visita mi perfil de LinkedIn",
     "github": "Visita mi perfil de GitHub",
-    "whatsapp": "Contáctame por WhatsApp"
+    "whatsapp": "Contáctame por WhatsApp",
+    "itch": "Visita mi perfil de itch.io"
   },
   "theme": {
     "selectTheme": "Seleccionar tema",

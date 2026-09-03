@@ -18,7 +18,7 @@
   <rect x="156" y="338" width="64" height="64" rx="8" fill="#4ec9b0" opacity=".22"/>
   <rect x="230" y="338" width="64" height="64" rx="8" fill="#dcdcaa" opacity=".22"/>
   <rect x="304" y="338" width="64" height="64" rx="8" fill="#c586c0" opacity=".22"/>
-  <rect x="512" y="344" width="88" height="88" rx="10" fill="#9cdcfe" opacity=".18"/>
-  <rect x="714" y="360" width="80" height="40" rx="8" fill="#f48771" opacity=".22"/>
+  <rect x="522" y="338" width="64" height="64" rx="10" fill="#9cdcfe" opacity=".18"/>
+  <rect x="716" y="350" width="80" height="40" rx="8" fill="#f48771" opacity=".22"/>
   <text x="120" y="520" fill="#569cd6" font-family="Fira Code, monospace" font-size="22">Next.js 15 · React 19 · TypeScript · Tailwind CSS 4</text>
 </svg>

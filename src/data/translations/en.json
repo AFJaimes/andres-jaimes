@@ -122,6 +122,15 @@
       "widgetTitle": "Virtual Pet - Evolved itch.io widget",
       "playTitle": "Play Virtual Pet - Evolved",
       "imageAlt": "Virtual Pet - Evolved cover art"
+    },
+    "virtualPetCreator": {
+      "text": "Virtual Pet Creator -> Next.js tool",
+      "title": "Virtual Pet Creator",
+      "description": "Companion web tool for Virtual Pet - Evolved. Upload a 256×448 spritesheet, 48×48 portrait, and 64×32 skill VFX; configure identity, stage bases, and signature skill; preview LCD animations; then export one PNG pack with an embedded vpet.json payload for the Unity importer.",
+      "linkText": "Open live tool",
+      "ariaLabel": "Open Virtual Pet Creator",
+      "previewTitle": "Virtual Pet Creator live preview",
+      "imageAlt": "Virtual Pet Creator IDE-style card art"
     }
   },
   "skills": {

@@ -25,6 +25,7 @@ import UiUxPlaybook from "./UiUxPlaybook/UiUxPlaybook";
 import Coltcg from "./Coltcg/Coltcg";
 import Matria from "./Matria/Matria";
 import VirtualPetEvolved from "./VirtualPetEvolved/VirtualPetEvolved";
+import VirtualPetCreator from "./VirtualPetCreator/VirtualPetCreator";
 
 type ProjectCard = {
   key: string;
@@ -116,6 +117,13 @@ const Projects: FunctionComponent = () => {
       text: t("projects.virtualPet.text"),
       title: t("projects.virtualPet.title"),
       component: <VirtualPetEvolved />,
+    },
+    {
+      key: "virtualPetCreator",
+      image: "/virtual-pet-creator-card.svg",
+      text: t("projects.virtualPetCreator.text"),
+      title: t("projects.virtualPetCreator.title"),
+      component: <VirtualPetCreator />,
     },
     {
       key: "arraysObjects",

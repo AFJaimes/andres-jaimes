@@ -1,28 +1,49 @@
 [
   {
-    "initialDate": "April 2023",
-    "finalDate": "January 2026",
-    "jobTitle": "UX/UI Senior Developer",
-    "companyName": "BairesDev",
-    "jobDescription": "Improved team efficiency by ~20% with reusable design systems and AI-assisted refactoring. Architected Akoya's design system and UI — application inventory tools and AI agent interfaces — and upgraded authentication and service-connection UX for usability and performance.",
+    "initialDate": "January 2026",
+    "finalDate": "TODAY",
+    "jobTitle": "UX/UI Senior Developer & Full-Stack Engineer",
+    "companyName": "GoDaddy",
+    "jobDescription": "Engineered modular UI design system elements with TypeScript and React.js for high-concurrency GoDaddy web applications. Accelerated feature delivery with front-end performance optimization and AI-driven refactoring workflows (Cursor, Claude, OpenCode). Led technical mentorship and workshops on UI component libraries and AI-driven development across engineering squads.",
     "technologies": [
       "React",
+      "React.js",
       "TypeScript",
       "Design Systems",
       "Cursor",
+      "Claude",
       "OpenCode",
-      "UI Architecture"
+      "Performance"
+    ],
+    "iconPath": "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"
+  },
+  {
+    "initialDate": "April 2023",
+    "finalDate": "January 2026",
+    "jobTitle": "UX/UI Senior Developer & Full-Stack Engineer",
+    "companyName": "BairesDev",
+    "jobDescription": "Accelerated development-team velocity by ~20% and cut debugging turnaround by ~30% with reusable design systems, technical mentorship, and AI-assisted refactoring (Cursor, Claude, OpenCode). Architected an enterprise design system from scratch — 20+ React/TypeScript UI components adopted across 10+ internal Akoya apps, including inventory tools and AI agent interfaces. Redesigned authentication flows and RESTful API service-connection UIs, cutting front-end load latency by ~25%.",
+    "technologies": [
+      "React",
+      "React.js",
+      "TypeScript",
+      "Design Systems",
+      "RESTful APIs",
+      "Cursor",
+      "Claude",
+      "OpenCode"
     ],
     "iconPath": "M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"
   },
   {
     "initialDate": "July 2021",
     "finalDate": "April 2023",
-    "jobTitle": "Front End Senior Developer",
+    "jobTitle": "Front End Senior Developer & Tech Lead",
     "companyName": "HUGE INC.",
-    "jobDescription": "Engineered high-profile React, TypeScript, Next.js, and GSAP work: NBA 75th-anniversary portal and live showcases; Tech Lead for Xfinity (NBC) HTML/React/GSAP/Three.js minigames on iPads across 150+ US stores; Stellantis launch portals; React-to-Vanilla conversion for Google Ads; AbbVie design-system migration from WordPress to React.",
+    "jobDescription": "Elevated to Tech Lead across major client engagements, delivering high-traffic apps for 5+ global tier-one accounts with React, Next.js, TypeScript, Semantic HTML, Sass, and GSAP. Built the NBA 75th-anniversary portal, live player showcases, and high-concurrency social forms supporting millions of users. Directed the Xfinity (NBC) retail launch — HTML/React/GSAP/Three.js minigames on iPads across 150+ US stores. Delivered Stellantis launch portals and a React-to-Vanilla JS/HTML/CSS pipeline that cut ad production time by ~40%. Migrated AbbVie's WordPress design system to React with 30+ standardized components, testing protocols, and analytics dashboards.",
     "technologies": [
       "React",
+      "React.js",
       "TypeScript",
       "Next.js",
       "GSAP",
@@ -35,12 +56,14 @@
   {
     "initialDate": "April 2016",
     "finalDate": "July 2021",
-    "jobTitle": "Front End Senior Developer & SEO Analyst",
+    "jobTitle": "Front End Senior Developer & SEO Lead Analyst",
     "companyName": "FINCARAIZ.COM.CO",
-    "jobDescription": "Led the migration from ASP.NET/C# to React/Next.js with SEO and mobile deep-link integration. Built dynamic keyword systems with Google Analytics and Search Console — ~50% organic traffic lift and 200%+ platform efficiency gains. Trained partner portals (Mercadolibre Chile, Fotocasa Spain) on React architecture and SEO.",
+    "jobDescription": "Led the full-stack migration from ASP.NET/C# to React/Next.js and a Node.js API ecosystem — ~80% faster performance, mobile responsiveness, and a 100 Lighthouse score. Built a localized keyword engine with Google Analytics and Search Console — ~50% organic traffic growth and 200%+ platform efficiency. Mentored 5+ developers and analysts at partner portals (MercadoLibre Chile, Fotocasa Spain) on React architecture, troubleshooting, and technical SEO.",
     "technologies": [
       "React",
+      "React.js",
       "Next.js",
+      "Node.js",
       "ASP.NET",
       "C#",
       "SEO",
@@ -52,9 +75,9 @@
   {
     "initialDate": "February 2015",
     "finalDate": "February 2016",
-    "jobTitle": "Systems Engineer",
+    "jobTitle": "Systems Engineer & Full-Stack Developer",
     "companyName": "ISMOCOL S.A",
-    "jobDescription": "Built an ASP.NET/SQL Server control system for pipeline logistics, inventory, and purchase orders. Automated payroll mass-mailing and internal communications. Redesigned the corporate web portal on a Material Design-based architecture.",
+    "jobDescription": "Built an ASP.NET/C# and SQL Server control system used nationwide by 300+ logistics staff for real-time shipment, material transport, and purchase-order tracking. Deployed a mass-mailing API for payroll that cut manual processing time by ~85%. Overhauled the corporate portal with Semantic HTML, CSS3, and Material Design — ~40% faster page loads.",
     "technologies": [
       "ASP.NET",
       "SQL Server",
@@ -68,8 +91,8 @@
     "finalDate": "December 2014",
     "jobTitle": "Web Developer",
     "companyName": "BUCARAMANGA CITY HALL",
-    "jobDescription": "Engineered a stratification certificate system that cut related administrative costs by 100%. Built inventory systems including a homeless population census and a recovery database for public records lost in a 1990s fire. Developed and maintained online government apps with ASP.NET and SQL Server.",
-    "technologies": ["ASP.NET", "C#", "SQL Server"],
+    "jobDescription": "Built a self-service stratification certificate platform that eliminated paper processing and cut related administrative costs by 100%. Owned full-lifecycle delivery for 8 municipal web portals — architecting 5 from scratch — plus SQL databases for a city-wide census and historical public-records recovery. Maintained high-availability government apps with ASP.NET, C#, JavaScript, HTML5, and SQL Server at 99.9% uptime.",
+    "technologies": ["ASP.NET", "C#", "SQL Server", "JavaScript", "HTML5"],
     "iconPath": "M15 11V5l-3-3-3 3v2H3v14h18V11h-6zm-8 8H5v-2h2v2zm0-4H5v-2h2v2zm0-4H5V9h2v2zm6 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v2zm0-4h-2V5h2v2zm6 12h-2v-2h2v2zm0-4h-2v-2h2v2z"
   },
   {

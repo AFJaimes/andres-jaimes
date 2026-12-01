@@ -1,35 +1,39 @@
 {
   "header": {
-    "softwareEngineer": "Ingeniero de Sistemas",
-    "uiUxSenior": "Desarrollador UI/UX Senior",
+    "softwareEngineer": "Ingeniero de Software Full-Stack",
+    "uiUxSenior": "Desarrollador UX/UI Senior",
     "catLover": "Amante de los Gatos"
   },
   "about": {
-    "description": "Desarrollador Frontend Senior e Ingeniero de Sistemas con más de 12 años de experiencia en arquitectura UI/UX, optimización de rendimiento y desarrollo web escalable. Me especializo en React, TypeScript y Next.js, e integro flujos con IA (Cursor, OpenCode) para acelerar la entrega sin sacrificar el craft.\n\nMe motiva transformar conceptos en aplicaciones de alto rendimiento y visualmente precisas para marcas globales — desde design systems y experiencias con motion hasta SEO medible y eficiencia operativa.\n\nMi enfoque combina tecnologías web modernas con resolución creativa de problemas. Creo que un gran código no solo debe funcionar perfectamente, sino también verse hermoso y sentirse intuitivo."
+    "description": "Ingeniero de Software Senior Frontend & Full-Stack e Ingeniero de Sistemas con más de 12 años de experiencia arquitectando aplicaciones web escalables, APIs RESTful y design systems UI/UX empresariales. Me especializo en React, TypeScript y Next.js, e integro flujos con IA (Cursor, Claude, OpenCode, Ollama) para acelerar la entrega sin sacrificar el craft.\n\nMe motiva transformar conceptos en aplicaciones de alto rendimiento y visualmente precisas para marcas globales — desde design systems y experiencias con motion hasta SEO medible, integraciones de API y eficiencia operativa.\n\nMi enfoque combina tecnologías web modernas con resolución creativa de problemas. Creo que un gran código no solo debe funcionar perfectamente, sino también verse hermoso y sentirse intuitivo."
   },
   "experience": {
     "today": "HOY",
     "workExperience": "Experiencia Laboral",
     "jobs": {
+      "godaddy": {
+        "jobTitle": "Desarrollador UX/UI Senior & Ingeniero Full-Stack",
+        "description": "Desarrollé elementos modulares de design system con TypeScript y React.js, impulsando la escalabilidad empresarial de aplicaciones web de alta concurrencia en GoDaddy. Aceleré la entrega de features y simplifiqué el mantenimiento de UI con optimización de rendimiento front-end y flujos de refactorización impulsados por IA (Cursor, Claude, OpenCode). Lideré mentoría técnica y workshops sobre librerías de componentes UI y prácticas de desarrollo con IA en equipos de ingeniería cross-functional."
+      },
       "bairesdev": {
-        "jobTitle": "Desarrollador UX/UI Senior",
-        "description": "Mejoré la eficiencia del equipo de desarrollo ~20% con design systems reutilizables y flujos de refactorización asistidos por IA (Cursor, OpenCode). Arquitecté el design system y la UI del ecosistema interno de Akoya — inventario de aplicaciones e interfaces de agentes de IA — y mejoré las UIs de autenticación y conexión de servicios en usabilidad y rendimiento. Stack centrado en React, TypeScript y arquitectura UI basada en componentes."
+        "jobTitle": "Desarrollador UX/UI Senior & Ingeniero Full-Stack",
+        "description": "Aceleré la velocidad del equipo de desarrollo ~20% y reduje los tiempos de debugging y troubleshooting ~30% con design systems reutilizables, mentoría técnica y flujos de refactorización asistidos por IA (Cursor, Claude, OpenCode). Arquitecté un design system empresarial desde cero, creando 20+ componentes UI reutilizables en React.js y TypeScript adoptados en 10+ aplicaciones internas de Akoya — incluyendo herramientas de inventario e interfaces de agentes de IA. Rediseñé sistemas de seguridad, flujos de autenticación e interfaces de conexión a servicios RESTful API, alineando stakeholders de ingeniería y reduciendo la latencia de carga front-end ~25%."
       },
       "huge": {
-        "jobTitle": "Desarrollador Front End Senior",
-        "description": "Desarrollé experiencias de alto perfil con React, TypeScript, Next.js y GSAP. Construí el portal del 75º aniversario de la NBA, showcases de jugadores en vivo y formularios sociales de alto tráfico. Tech Lead de minijuegos HTML/React/GSAP/Three.js para Xfinity (NBC) en iPads de 150+ tiendas en EE. UU. Entregué portales de lanzamiento Stellantis, un pipeline automatizado React → Vanilla JS/HTML/CSS para Google Ads, y la migración del design system de AbbVie de WordPress a React con nuevas librerías de componentes y dashboards."
+        "jobTitle": "Desarrollador Front End Senior & Tech Lead",
+        "description": "Ascendí a Tech Lead en engagements de clientes mayores, entregando aplicaciones web de alto tráfico para 5+ cuentas enterprise globales de primer nivel con React.js, Next.js, TypeScript, HTML5, Semantic HTML, Sass y GSAP en equipos Agile. Construí el portal insignia del 75º aniversario de la NBA, showcases de jugadores en vivo y APIs sociales de alta concurrencia para millones de usuarios globales. Dirigí un squad multidisciplinario para el lanzamiento retail de Xfinity (NBC), desplegando aplicaciones interactivas HTML5/React/GSAP/Three.js en iPads de 150+ tiendas en EE. UU. Desarrollé portales React para lanzamientos de lujo Stellantis y un pipeline compilador React → Vanilla JS/HTML5/CSS3 que redujo el tiempo de producción de ads ~40%. Lideré la migración completa del design system legacy WordPress de AbbVie a React.js, estableciendo 30+ componentes UI estandarizados, protocolos de testing y dashboards de analytics internos."
       },
       "fincaraiz": {
-        "jobTitle": "Desarrollador Front End Senior y Analista SEO",
-        "description": "Lideré la migración estratégica de ASP.NET/C# a React/Next.js, mejorando rendimiento e integrando SEO con deep links móviles. Implementé sistemas dinámicos de keywords con Google Analytics y Search Console — ~50% más tráfico orgánico y +200% de eficiencia de plataforma. Capacité a desarrolladores y analistas de portales partner (Mercadolibre Chile, Fotocasa España) en arquitecturas React y buenas prácticas SEO."
+        "jobTitle": "Desarrollador Front End Senior & Analista SEO Lead",
+        "description": "Amplié el alcance desde ingeniería front-end para liderar la migración arquitectónica full-stack de ASP.NET/C# legacy a un ecosistema moderno React/Next.js y APIs Node.js, impulsando rendimiento y velocidad del sitio ~80%, introduciendo responsividad móvil y logrando un score 100 en Lighthouse. Implementé un motor de reconocimiento de keywords localizado para terminología inmobiliaria regional colombiana vía Google Analytics y Search Console — ~50% más tráfico orgánico y +200% de eficiencia de plataforma. Capacité y mentoré a 5+ desarrolladores y analistas en portales partner internacionales (MercadoLibre Chile, Fotocasa España), presentando workshops técnicos para alinear arquitecturas React escalables, flujos de troubleshooting y SEO técnico."
       },
       "ismocol": {
-        "jobTitle": "Ingeniero de Sistemas",
-        "description": "Desarrollé un sistema de control en ASP.NET/SQL Server para logística de ductos, inventario y órdenes de compra. Automaticé procesos internos, incluido un módulo de correo masivo para nómina y comunicaciones. Rediseñé el portal corporativo con una arquitectura basada en Material Design."
+        "jobTitle": "Ingeniero de Sistemas & Desarrollador Full-Stack",
+        "description": "Construí un sistema de control empresarial ASP.NET/C# y SQL Server usado a nivel nacional en Colombia por 300+ personal de logística y operadores de transporte para tracking en tiempo real de envíos, transporte de materiales y órdenes de compra. Optimicé flujos corporativos desplegando un módulo API de correo masivo para distribución de nómina, reduciendo el tiempo de procesamiento manual ~85%. Renové el portal web corporativo con Semantic HTML, CSS3 y arquitectura responsive basada en Material Design, reduciendo tiempos de carga ~40%."
       },
       "bucaramanga": {
         "jobTitle": "Desarrollador web",
-        "description": "Desarrollé un sistema de generación de certificados de estratificación que redujo en 100% costos administrativos relacionados. Creé sistemas de inventario, incluido un censo de población en situación de calle y una base de recuperación de registros de funcionarios públicos perdidos en un incendio de los 90. Desarrollé y mantuve aplicaciones de gobierno en línea con ASP.NET, C# y SQL Server."
+        "description": "Establecí una plataforma de generación de certificados de estratificación de autoservicio para la población de Bucaramanga, eliminando el procesamiento en papel y reduciendo costos administrativos relacionados en 100%. Avancé a ownership del ciclo de vida completo de 8 portales web municipales — arquitectando 5 desde cero — más bases de datos SQL relacionales para un censo a nivel ciudad y un sistema de recuperación de registros públicos históricos. Ejecuté troubleshooting y debugging continuo en aplicaciones web gubernamentales de alta disponibilidad con ASP.NET, C#, JavaScript, HTML5 y SQL Server, manteniendo 99.9% de uptime."
       },
       "imagengroup": {
         "jobTitle": "Asistente de sistemas",
@@ -139,7 +143,8 @@
     "designSystems": "Sistemas de Diseño",
     "aiTools": "IA y Productividad",
     "toolsPerf": "Tools, SEO y Performance",
-    "others": "Otros"
+    "others": "Otros",
+    "languages": "Idiomas"
   },
   "social": {
     "linkedin": "Visita mi perfil de LinkedIn",
@@ -160,9 +165,9 @@
     "closeModal": "Cerrar vista previa del proyecto"
   },
   "meta": {
-    "title": "Andrés Felipe Jaimes Sánchez | Desarrollador Frontend Senior y Especialista en UI/UX",
-    "description": "Desarrollador Frontend Senior y Especialista en UI/UX. Más de 12 años en React, TypeScript, Next.js, design systems y flujos con IA — creando experiencias digitales de alto rendimiento.",
-    "keywords": "desarrollador frontend, desarrollador react, typescript, next.js, diseñador UI/UX, desarrollador web, ingeniero de software, ingeniero frontend, react.js, desarrollador javascript"
+    "title": "Andrés Felipe Jaimes Sánchez | Ingeniero de Software Senior Frontend & Full-Stack",
+    "description": "Ingeniero de Software Senior Frontend & Full-Stack y Especialista UX/UI. Más de 12 años en React, TypeScript, Next.js, design systems, APIs y flujos con IA — creando experiencias digitales de alto rendimiento.",
+    "keywords": "desarrollador frontend, ingeniero full-stack, desarrollador react, typescript, next.js, diseñador UI/UX, desarrollador web, ingeniero de software, ingeniero frontend, react.js, desarrollador javascript"
   },
   "footer": {
     "tagline": "listo para el siguiente commit",

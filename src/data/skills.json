@@ -5,43 +5,54 @@
       "React.js",
       "Next.js",
       "TypeScript",
-      "JavaScript",
-      "HTML",
-      "CSS",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "Semantic HTML",
+      "CSS3",
+      "Sass",
       "Tailwind CSS",
       "Material-UI",
-      "Sass",
       "GSAP",
-      "Three.js"
+      "Three.js",
+      "Responsive Web Design",
+      "Web Accessibility (WCAG)"
     ]
   },
   {
     "title": "Backend, Data & Cloud",
     "content": [
+      "Node.js",
+      "RESTful APIs",
+      "API Integration",
       "Supabase",
       "PostgreSQL",
-      "Node.js",
       "SQL Server",
       "ASP.NET",
-      "C#"
+      "C#",
+      "Security & Authentication UIs"
     ]
   },
   {
     "title": "Design Systems",
     "content": [
-      "Design Tokens",
+      "Design Systems Architecture",
       "Component Libraries",
+      "Design Tokens",
       "Style Guides",
-      "Design Patterns"
+      "UI/UX Engineering",
+      "Core Web Vitals"
     ]
   },
   {
     "title": "AI & Productivity",
     "content": [
       "Cursor",
+      "Claude",
       "OpenCode",
       "Ollama",
-      "Prompt Engineering"
+      "Prompt Engineering",
+      "AI-Assisted Refactoring",
+      "AI Agent Interfaces"
     ]
   },
   {
@@ -50,6 +61,7 @@
       "Google Search Console",
       "Google Analytics",
       "Web Performance Optimization",
+      "Automated Testing",
       "CI/CD",
       "Git",
       "GitHub"
@@ -58,12 +70,21 @@
   {
     "title": "Others",
     "content": [
+      "Technical Leadership",
+      "Technical Mentorship",
+      "Agile / Scrum",
+      "Stakeholder Alignment",
       "Motion Design",
       "SEO Analysis",
       "UI/UX Design",
-      "Responsive Web Design",
-      "Testing",
-      "Scrum Master"
+      "Troubleshooting"
+    ]
+  },
+  {
+    "title": "Languages",
+    "content": [
+      "Spanish (Native)",
+      "English (Professional Working)"
     ]
   }
 ]

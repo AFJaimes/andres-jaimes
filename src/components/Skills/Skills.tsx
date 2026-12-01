@@ -11,6 +11,7 @@ const skillKeyMap: Record<string, string> = {
   "AI & Productivity": "skills.aiTools",
   "Tools, SEO & Performance": "skills.toolsPerf",
   Others: "skills.others",
+  Languages: "skills.languages",
 };
 
 const Skills: FunctionComponent = () => {

@@ -1,35 +1,39 @@
 {
   "header": {
-    "softwareEngineer": "Software Engineer",
-    "uiUxSenior": "UI/UX Senior Developer",
+    "softwareEngineer": "Full-Stack Software Engineer",
+    "uiUxSenior": "UX/UI Senior Developer",
     "catLover": "Cat Lover"
   },
   "about": {
-    "description": "Senior Frontend Developer and Systems Engineer with over 12 years of experience in UI/UX architecture, performance optimization, and scalable web development. I specialize in React, TypeScript, and Next.js, and integrate AI-driven workflows (Cursor, OpenCode) to accelerate delivery without sacrificing craft.\n\nI'm driven by transforming concepts into high-performance, visually sharp applications for global brands — from design systems and motion-rich experiences to measurable SEO and operational gains.\n\nMy approach combines modern web technologies with creative problem-solving. I believe great code should not only work flawlessly but also look beautiful and feel intuitive."
+    "description": "Senior Frontend & Full-Stack Software Engineer and Systems Engineer with over 12 years of experience architecting scalable web applications, RESTful APIs, and enterprise UI/UX design systems. I specialize in React, TypeScript, and Next.js, and integrate AI-driven workflows (Cursor, Claude, OpenCode, Ollama) to accelerate delivery without sacrificing craft.\n\nI'm driven by transforming concepts into high-performance, visually sharp applications for global brands — from design systems and motion-rich experiences to measurable SEO, API integrations, and operational gains.\n\nMy approach combines modern web technologies with creative problem-solving. I believe great code should not only work flawlessly but also look beautiful and feel intuitive."
   },
   "experience": {
     "today": "TODAY",
     "workExperience": "Work Experience",
     "jobs": {
+      "godaddy": {
+        "jobTitle": "UX/UI Senior Developer & Full-Stack Engineer",
+        "description": "Engineered modular UI design system elements utilizing TypeScript and React.js, driving enterprise scalability for high-concurrency GoDaddy web applications. Accelerated feature delivery and simplified UI maintenance by driving front-end performance optimization and implementing AI-driven refactoring workflows (Cursor, Claude, OpenCode). Spearheaded technical mentorship and workshops on UI component libraries and AI-driven development practices across cross-functional engineering squads."
+      },
       "bairesdev": {
-        "jobTitle": "UX/UI Senior Developer",
-        "description": "Improved development-team efficiency by ~20% through reusable design systems and AI-assisted refactoring workflows (Cursor, OpenCode). Architected the design system and UI for Akoya's internal ecosystem — application inventory tools and AI agent interfaces — and upgraded authentication and service-connection UIs for usability and performance. Stack centered on React, TypeScript, and component-driven UI architecture."
+        "jobTitle": "UX/UI Senior Developer & Full-Stack Engineer",
+        "description": "Accelerated development team velocity by 20% and reduced debugging and troubleshooting turnaround times by 30% through reusable design systems, technical mentorship, and AI-assisted refactoring workflows (Cursor, Claude, OpenCode). Architected an enterprise design system from the ground up, creating 20+ reusable UI components in React.js and TypeScript adopted across 10+ internal applications for Akoya, including application inventory tools and AI agent interfaces. Redesigned security systems, authentication flows, and RESTful API service-connection interfaces, aligning cross-functional engineering stakeholders and cutting front-end load latency by 25%."
       },
       "huge": {
-        "jobTitle": "Front End Senior Developer",
-        "description": "Engineered high-profile experiences with React, TypeScript, Next.js, and GSAP. Built the NBA 75th-anniversary portal, live player showcases, and high-traffic social forms. Tech Lead for Xfinity (NBC) HTML/React/GSAP/Three.js minigames on iPads across 150+ US stores. Delivered Stellantis launch portals, an automated React-to-Vanilla JS/HTML/CSS pipeline for Google Ads, and AbbVie's design-system migration from WordPress to React with new component libraries and dashboards."
+        "jobTitle": "Front End Senior Developer & Tech Lead",
+        "description": "Elevated to Tech Lead across major client engagements, delivering high-traffic web applications for 5+ global tier-one enterprise accounts using React.js, Next.js, TypeScript, HTML5, Semantic HTML, Sass, and GSAP within Agile teams. Engineered the NBA's 75th-anniversary flagship portal, live player showcases, and high-concurrency social interaction APIs supporting millions of global users. Directed a multidisciplinary engineering squad for an Xfinity (NBC) retail launch, deploying interactive HTML5/React/GSAP/Three.js applications across iPads in 150+ US stores. Developed interactive React portals for Stellantis luxury automotive launches and streamlined a React-to-Vanilla JS/HTML5/CSS3 compiler pipeline that cut ad production time by 40%. Spearheaded the complete migration of AbbVie's legacy WordPress design system to React.js, establishing 30+ standardized UI components, testing protocols, and internal analytics dashboards."
       },
       "fincaraiz": {
-        "jobTitle": "Front End Senior Developer & SEO Analyst",
-        "description": "Led the strategic migration from ASP.NET/C# to React/Next.js, improving performance and wiring SEO with mobile deep links. Implemented dynamic keyword systems with Google Analytics and Search Console — ~50% organic traffic growth and 200%+ platform efficiency. Trained developers and analysts at partner portals (Mercadolibre Chile, Fotocasa Spain) on React architectures and SEO best practices."
+        "jobTitle": "Front End Senior Developer & SEO Lead Analyst",
+        "description": "Expanded scope from front-end engineering to lead the full-stack architectural migration from legacy ASP.NET/C# to a modern React/Next.js and Node.js API ecosystem, boosting site performance and speed by 80%, introducing mobile responsiveness, and achieving a 100 Lighthouse score. Implemented a localized keyword-recognition engine tailored to regional Colombian real-estate terminology via Google Analytics and Search Console, driving a 50% surge in organic traffic and improving platform efficiency by over 200%. Trained and mentored 5+ developers and analysts across international partner portals (MercadoLibre Chile, Fotocasa Spain), presenting technical workshops to align scalable React architectures, troubleshooting workflows, and technical SEO."
       },
       "ismocol": {
-        "jobTitle": "Systems Engineer",
-        "description": "Developed an ASP.NET/SQL Server control system for pipeline logistics, inventory, and purchase orders. Automated internal processes including a mass-mailing module for payroll and communications. Redesigned the corporate portal using a Material Design-based architecture."
+        "jobTitle": "Systems Engineer & Full-Stack Developer",
+        "description": "Constructed an enterprise ASP.NET/C# and SQL Server control system used nationwide across Colombia by 300+ logistics staff and transport operators for real-time shipment, material transport, and purchase-order tracking. Streamlined corporate workflows by deploying a mass-mailing API module for payroll distribution, reducing manual processing time by 85%. Overhauled the corporate web portal using Semantic HTML, CSS3, and a Material Design-based responsive architecture, cutting page load times by 40%."
       },
       "bucaramanga": {
         "jobTitle": "Web Developer",
-        "description": "Engineered a stratification certificate generation system that reduced related administrative costs by 100%. Built inventory systems including a homeless population census and a recovery database for public official records lost in a 1990s fire. Developed and maintained online government applications with ASP.NET, C#, and SQL Server."
+        "description": "Established a self-service stratification certificate generation platform serving Bucaramanga's general population, eliminating paper processing and reducing related administrative costs by 100%. Progressed to own full lifecycle delivery for 8 municipal web portals—architecting 5 from scratch—plus relational SQL databases for a city-wide census and a historical public-records recovery system. Executed continuous troubleshooting and debugging across high-availability government web applications using ASP.NET, C#, JavaScript, HTML5, and SQL Server, maintaining 99.9% uptime."
       },
       "imagengroup": {
         "jobTitle": "Systems Assistant",
@@ -139,7 +143,8 @@
     "designSystems": "Design Systems",
     "aiTools": "AI & Productivity",
     "toolsPerf": "Tools, SEO & Performance",
-    "others": "Others"
+    "others": "Others",
+    "languages": "Languages"
   },
   "social": {
     "linkedin": "Visit my LinkedIn profile",
@@ -160,9 +165,9 @@
     "closeModal": "Close project preview"
   },
   "meta": {
-    "title": "Andrés Felipe Jaimes Sánchez | Senior Frontend Developer & UI/UX Specialist",
-    "description": "Senior Frontend Developer & UI/UX Specialist. 12+ years in React, TypeScript, Next.js, design systems, and AI-assisted workflows — building high-performance digital experiences.",
-    "keywords": "frontend developer, react developer, typescript, next.js, UI/UX designer, web developer, software engineer, frontend engineer, react.js, javascript developer"
+    "title": "Andrés Felipe Jaimes Sánchez | Senior Frontend & Full-Stack Software Engineer",
+    "description": "Senior Frontend & Full-Stack Software Engineer and UX/UI Specialist. 12+ years in React, TypeScript, Next.js, design systems, APIs, and AI-assisted workflows — building high-performance digital experiences.",
+    "keywords": "frontend developer, full-stack engineer, react developer, typescript, next.js, UI/UX designer, web developer, software engineer, frontend engineer, react.js, javascript developer"
   },
   "footer": {
     "tagline": "ready for the next commit",

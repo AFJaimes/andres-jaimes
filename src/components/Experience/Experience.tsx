@@ -8,6 +8,7 @@ import TimelineIcon from "./TimelineIcon/TimelineIcon";
 import { gsap } from "gsap";
 
 const companyKeyMap: Record<string, string> = {
+  GoDaddy: "godaddy",
   BairesDev: "bairesdev",
   "HUGE INC.": "huge",
   "FINCARAIZ.COM.CO": "fincaraiz",
